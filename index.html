@@ -41,7 +41,7 @@
         <div class="brand-wrapper d-flex align-items-center gap-3">
           <img src="assets/images/jeppiaar-logo.png" alt="Jeppiaar University" class="jeppiaar-topbar-logo" style="height: 42px; width: auto; max-width: 175px; object-fit: contain; border-radius: 4px; background: #ffffff; padding: 2px 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
           <div>
-            <h1 class="jain-title-text" style="font-size: 0.95rem; font-weight: 800; color: #1e1b4b; line-height: 1.2; margin: 0;">JEPPIAAR UNIVERSITY</h1>
+            <h1 class="jain-title-text" style="font-size: 0.95rem; font-weight: 800; color: #384020; line-height: 1.2; margin: 0;">JEPPIAAR UNIVERSITY</h1>
             <p class="jain-subtitle-text mb-0" style="font-size: 0.70rem; font-weight: 600; color: #475569; letter-spacing: 0.2px;">INSTITUTIONAL PERFORMANCE &amp; ANALYTICS &bull; ALL 10 CONSTITUENT FACULTIES</p>
           </div>
         </div>
@@ -98,7 +98,7 @@
         <!-- Horizontal Tabs -->
         <div class="subnav-tabs">
           <a href="#sectionKpis" class="subnav-pill active"><i class="bi bi-house-door"></i> Overview &amp; Ledger</a>
-          <a href="#sectionCampusComparison" class="subnav-pill"><i class="bi bi-buildings"></i> BLR vs KOCHI</a>
+          <a href="#sectionCampusComparison" class="subnav-pill"><i class="bi bi-buildings"></i> Chennai vs KOCHI</a>
           <a href="#sectionAcademic" class="subnav-pill"><i class="bi bi-mortarboard"></i> Academics</a>
           <a href="#sectionFinance" class="subnav-pill"><i class="bi bi-cash-stack"></i> Finance</a>
           <a href="#sectionResearch" class="subnav-pill"><i class="bi bi-journal-text"></i> Research</a>
@@ -189,7 +189,7 @@
                 <td class="fw-bold text-primary">#WF-9821 <i class="bi bi-box-arrow-up-right small text-muted ms-1"></i></td>
                 <td><span class="badge bg-light text-dark border">Finance</span></td>
                 <td>Annual Day Budget Sanction</td>
-                <td class="fw-semibold">FET BLR - Request to Sanction for 4 Lakhs Amount for Annual day</td>
+                <td class="fw-semibold">FET Chennai - Request to Sanction for 4 Lakhs Amount for Annual day</td>
                 <td>Dr. R. K. Narayanan (Dean)</td>
                 <td><span class="badge bg-primary bg-opacity-10 text-primary">Super Admin</span></td>
                 <td><span class="badge bg-danger">High</span></td>
@@ -258,14 +258,14 @@
             <span class="text-muted small d-none d-md-inline">&bull; Consolidated Institutional Performance Data Feed</span>
           </div>
 
-          <!-- 3 Comparison Views (Requirement 6: All Colleges, BLR vs KOCHI, Individual College) -->
+          <!-- 3 Comparison Views (Requirement 6: All Colleges, Chennai vs KOCHI, Individual College) -->
           <div class="d-flex align-items-center gap-2">
             <div class="view-mode-pill-group" id="groupComparisonViews">
               <button type="button" class="view-mode-pill active" id="btnViewAllColleges" onclick="window.setComparisonView('all')">
                 <i class="bi bi-grid-3x3-gap-fill"></i> All 10 Colleges
               </button>
               <button type="button" class="view-mode-pill" id="btnViewBlrVsKochi" onclick="window.setComparisonView('campus')">
-                <i class="bi bi-buildings-fill"></i> BLR vs KOCHI
+                <i class="bi bi-buildings-fill"></i> Chennai vs KOCHI
               </button>
               <button type="button" class="view-mode-pill" id="btnViewIndividual" onclick="window.setComparisonView('college')">
                 <i class="bi bi-building"></i> Individual College
@@ -312,8 +312,8 @@
               <i class="bi bi-geo-alt"></i> Campus Location
             </label>
             <select id="filterCampus" class="form-select form-select-sm">
-              <option value="ALL" selected>All Campuses (BLR &amp; KOCHI)</option>
-              <option value="BLR">Bangalore Campus (3 Faculties)</option>
+              <option value="ALL" selected>All Campuses (Chennai &amp; KOCHI)</option>
+              <option value="CHENNAI">Chennai Campus (3 Faculties)</option>
               <option value="KOCHI">Kochi Campus (7 Faculties)</option>
             </select>
           </div>
@@ -325,9 +325,9 @@
             </label>
             <select id="filterCollege" class="form-select form-select-sm">
               <option value="all" selected>All 10 Faculties</option>
-              <option value="1">FET - Engg &amp; Tech (BLR)</option>
-              <option value="2">FCOM - Commerce (BLR)</option>
-              <option value="3">FMS - Management Studies (BLR)</option>
+              <option value="1">FET - Engg &amp; Tech (Chennai)</option>
+              <option value="2">FCOM - Commerce (Chennai)</option>
+              <option value="3">FMS - Management Studies (Chennai)</option>
               <option value="4">FAC - Arts &amp; Commerce (KOC)</option>
               <option value="5">FAHSS - Humanities &amp; Social Sci (KOC)</option>
               <option value="6">FCD - Creative Arts &amp; Design (KOC)</option>
@@ -406,7 +406,7 @@
                     <span class="kpi-title">Total Student Strength</span>
                     
                   </div>
-                  <div class="kpi-icon-wrapper" style="background:#eff6ff; color:#2563eb;">
+                  <div class="kpi-icon-wrapper" style="background:#edf2e2; color:#384020;">
                     <i class="bi bi-mortarboard-fill"></i>
                   </div>
                 </div>
@@ -526,7 +526,7 @@
                     <span class="kpi-title">Research Publications</span>
                     
                   </div>
-                  <div class="kpi-icon-wrapper" style="background:#eff6ff; color:#3b82f6;">
+                  <div class="kpi-icon-wrapper" style="background:#fef5df; color:#c48a1a;">
                     <i class="bi bi-journal-richtext"></i>
                   </div>
                 </div>
@@ -628,19 +628,19 @@
         </section>
 
                 <!-- ----------------------------------------------------------------- -->
-        <!-- SECTION 1B: BLR VS KOCHI CONSOLIDATED INSTITUTIONAL COMPARISON    -->
+        <!-- SECTION 1B: CHENNAI VS KOCHI CONSOLIDATED INSTITUTIONAL COMPARISON -->
         <!-- ----------------------------------------------------------------- -->
         <section id="sectionCampusComparison" class="section-anchor mb-4">
           <div class="analytics-section-header">
             <div>
               <h2 class="section-title">
                 <span class="section-icon-box"><i class="bi bi-diagram-3-fill"></i></span>
-                Consolidated Institutional Comparison: Bangalore (BLR) vs Kochi (KOCHI) Campuses
+                Consolidated Institutional Comparison: Chennai vs Kochi (KOCHI) Campuses
               </h2>
               <p class="section-subtitle">Multi-vector institutional audit comparing student enrollment, academic outcomes, research, finance, and placement</p>
             </div>
             <div class="d-flex align-items-center gap-2">
-              <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle">BLR: 3 Faculties &bull; 10,210 Students</span>
+              <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle">Chennai: 3 Faculties &bull; 10,210 Students</span>
               <span class="badge bg-success bg-opacity-10 text-success border border-success-subtle">KOCHI: 7 Faculties &bull; 13,250 Students</span>
               <button type="button" class="btn btn-sm section-collapse-btn" data-bs-toggle="collapse" data-bs-target="#collapseCampusComparison" aria-expanded="true" title="Collapse/Expand Section">
                 <i class="bi bi-chevron-up me-1"></i><span class="collapse-label">Collapse</span>
@@ -656,7 +656,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Student Strength</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-dark">10,210</div>
                     </div>
                     <div class="text-end">
@@ -673,7 +673,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Pass Percentage</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-success">92.01%</div>
                     </div>
                     <div class="text-end">
@@ -681,7 +681,7 @@
                       <div class="fw-bold fs-5 text-primary">89.30%</div>
                     </div>
                   </div>
-                  <div class="text-xs text-muted mt-2 border-top pt-1">Delta: <strong>+2.71 pp</strong> BLR Advantage</div>
+                  <div class="text-xs text-muted mt-2 border-top pt-1">Delta: <strong>+2.71 pp</strong> Chennai Advantage</div>
                 </div>
               </div>
 
@@ -690,7 +690,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Fee Realization</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-dark">93.05%</div>
                     </div>
                     <div class="text-end">
@@ -707,7 +707,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Placement Rate &amp; Avg CTC</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-success">91.25% <small class="fs-6 text-muted">(₹9.23L)</small></div>
                     </div>
                     <div class="text-end">
@@ -715,7 +715,7 @@
                       <div class="fw-bold fs-5 text-primary">87.15% <small class="fs-6 text-muted">(₹7.58L)</small></div>
                     </div>
                   </div>
-                  <div class="text-xs text-muted mt-2 border-top pt-1">Highest: <strong>₹52.0 LPA</strong> (FET-BLR)</div>
+                  <div class="text-xs text-muted mt-2 border-top pt-1">Highest: <strong>₹52.0 LPA</strong> (FET-Chennai)</div>
                 </div>
               </div>
             </div>
@@ -726,7 +726,7 @@
                 <div class="dashboard-card">
                   <div class="card-title-bar">
                     <h3 class="card-header-title">
-                      <i class="bi bi-bar-chart-line-fill text-primary"></i> Multi-Vector Performance Comparison: Bangalore vs Kochi Campuses
+                      <i class="bi bi-bar-chart-line-fill text-primary"></i> Multi-Vector Performance Comparison: Chennai vs Kochi Campuses
                     </h3>
                     <span class="card-header-badge bg-light text-dark border">Consolidated Metrics Normalized &bull; Click to Inspect</span>
                   </div>
@@ -1057,10 +1057,10 @@
                       <label for="selectFunnelCollege" class="text-xs text-muted mb-0 fw-semibold text-nowrap"><i class="bi bi-buildings"></i> College:</label>
                       <select id="selectFunnelCollege" class="form-select form-select-sm py-1 pe-4" style="min-width: 170px; font-size: 0.78rem;">
                         <option value="all">All Colleges Consolidated</option>
-                        <option value="1">FET - Engg &amp; Tech (BLR)</option>
+                        <option value="1">FET - Engg &amp; Tech (Chennai)</option>
                         <option value="2">CMS - Management Studies</option>
                         <option value="3">FCA - Computer Applications</option>
-                        <option value="4">FCOM - Commerce (BLR)</option>
+                        <option value="4">FCOM - Commerce (Chennai)</option>
                         <option value="5">FHS - Health Sciences</option>
                         <option value="6">SSA - Sciences &amp; Arts</option>
                         <option value="7">SOD - Design, Media &amp; Arts</option>
@@ -1203,8 +1203,8 @@
                     <label for="selectBiometricCollege" class="text-xs text-muted mb-0 fw-semibold text-nowrap"><i class="bi bi-buildings"></i> Faculty:</label>
                     <select id="selectBiometricCollege" class="form-select form-select-sm py-1 pe-4" style="min-width: 155px; font-size: 0.78rem;">
                       <option value="all">All Colleges Consolidated</option>
-                      <option value="1">FET - Engg &amp; Tech (BLR)</option>
-                      <option value="2">FCOM - Commerce (BLR)</option>
+                      <option value="1">FET - Engg &amp; Tech (Chennai)</option>
+                      <option value="2">FCOM - Commerce (Chennai)</option>
                       <option value="3">FMS - Management Studies</option>
                       <option value="4">FAC - Arts &amp; Commerce (KOC)</option>
                       <option value="5">FAHSS - Humanities &amp; Social Sci</option>
@@ -1391,7 +1391,7 @@
                     </li>
                     <li class="d-flex align-items-start gap-2">
                       <i class="bi bi-exclamation-circle text-warning mt-1"></i>
-                      <div><strong>SFR Governance:</strong> FCOM-BLR Student-Faculty Ratio at 23.16:1 requires sanctioning 14 additional faculty posts.</div>
+                      <div><strong>SFR Governance:</strong> FCOM-Chennai Student-Faculty Ratio at 23.16:1 requires sanctioning 14 additional faculty posts.</div>
                     </li>
                   </ul>
                 </div>
@@ -1595,7 +1595,7 @@
               &copy; 2026 <strong>Jeppiaar University</strong> &bull; NOVAPORTAL ERP Enterprise Analytics Suite. All Rights Reserved.
             </div>
             <div class="d-flex align-items-center gap-3 mt-2 mt-md-0">
-              <span>Bangalore Campus (3 Faculties) &bull; Kochi Campus (7 Faculties)</span>
+              <span>Chennai Campus (3 Faculties) &bull; Kochi Campus (7 Faculties)</span>
             </div>
           </div>
         </div>
@@ -1611,12 +1611,12 @@
       <div class="modal-content border-0 shadow-lg">
         
         <!-- Modal Header -->
-        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#1e1b4b; color:#fff;">
+        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#384020; color:#fff;">
           <div class="d-flex align-items-center gap-3">
             <span class="badge bg-warning text-dark px-2 py-1 fw-bold fs-6" id="wfModalId">#WF-9821</span>
             <div>
-              <h5 class="m-0 fw-bold text-white" id="wfModalTitle">FET BLR - Request to Sanction for 4 Lakhs Amount for Annual day</h5>
-              <div class="small text-white text-opacity-75" id="wfModalSubtitle">Faculty of Engineering and Technology - BLR (FET-BLR)</div>
+              <h5 class="m-0 fw-bold text-white" id="wfModalTitle">FET Chennai - Request to Sanction for 4 Lakhs Amount for Annual day</h5>
+              <div class="small text-white text-opacity-75" id="wfModalSubtitle">College of Engineering and Technology - Chennai (FET-Chennai)</div>
             </div>
           </div>
           <div class="d-flex align-items-center gap-2">
@@ -1658,7 +1658,7 @@
           <div class="p-3 mb-3 bg-white rounded border shadow-sm">
             <h6 class="fw-bold text-navy mb-2"><i class="bi bi-chat-left-text text-primary me-2"></i> Query Details &amp; Justification Note</h6>
             <p class="text-muted mb-2" id="wfModalQueryText" style="line-height: 1.6; font-size: 0.92rem;">
-              Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Bangalore Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
+              Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Chennai Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
             </p>
             <div class="d-flex align-items-center gap-2 text-muted small pt-2 border-top">
               <span><i class="bi bi-clock me-1"></i> Submission Date: <strong id="wfModalCreated">17-11-2026</strong></span>
@@ -1675,10 +1675,10 @@
             </div>
 
             <!-- Embedded Document Preview Card -->
-            <div class="p-3 rounded border position-relative" style="background-color: #fafbfc; border-left: 4px solid #1e40af !important;">
+            <div class="p-3 rounded border position-relative" style="background-color: #fafbfc; border-left: 4px solid #384020 !important;">
               <div class="d-flex align-items-center justify-content-between border-bottom pb-2 mb-2 flex-wrap gap-2">
                 <div>
-                  <strong class="text-navy" id="wfDocName">FET_BLR_Annual_Day_Sanction_Requisition_4Lakhs.pdf</strong>
+                  <strong class="text-navy" id="wfDocName">FET_Chennai_Annual_Day_Sanction_Requisition_4Lakhs.pdf</strong>
                   <div class="text-muted small">File size: 2.8 MB &bull; ERP Secure Vault Document #DOC-2026-9821</div>
                 </div>
                 <div class="d-flex align-items-center gap-2">
@@ -1696,7 +1696,7 @@
                   <div class="text-muted small">Statutory Academic Moderation &amp; Authentication Clearance Docket</div>
                 </div>
                 <div class="row g-2 py-1">
-                  <div class="col-sm-6"><strong>College:</strong> <span id="wfDocCollege">Faculty of Engineering and Technology (BLR)</span></div>
+                  <div class="col-sm-6"><strong>College:</strong> <span id="wfDocCollege">College of Engineering and Technology (Chennai)</span></div>
                   <div class="col-sm-6"><strong>Academic Year / Sem:</strong> 2026-2027 &bull; Odd Semester</div>
                   <div class="col-sm-6"><strong>Verification Status:</strong> <span class="badge bg-success bg-opacity-10 text-success fw-bold">Board of Examiners 100% Cleared</span></div>
                   <div class="col-sm-6"><strong>Audit Category:</strong> Statutory Moderation Sign-Off</div>
@@ -1752,15 +1752,15 @@
             <img src="assets/images/jeppiaar-emblem.png" alt="Jeppiaar University Emblem" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,0.25);">
             <div>
               <div class="d-flex align-items-center gap-2 flex-wrap">
-                <span class="badge bg-warning text-dark fw-bold" id="modalCollegeCode">FET-BLR</span>
-                <span class="badge bg-light text-primary" id="modalCampusBadge">Bangalore Campus</span>
+                <span class="badge bg-warning text-dark fw-bold" id="modalCollegeCode">FET-Chennai</span>
+                <span class="badge bg-light text-primary" id="modalCampusBadge">Chennai Campus</span>
                 <span class="badge bg-secondary bg-opacity-25 text-white" id="modalEstYear">Est. 2005</span>
                 <span class="badge bg-info text-dark fw-bold" id="modalActiveModuleBadge"><i class="bi bi-clock-history me-1"></i> Attendance Drill-Down</span>
               </div>
-              <h5 class="modal-title fw-bold text-white mb-0 mt-1" id="modalCollegeName">Faculty of Engineering and Technology - BLR</h5>
+              <h5 class="modal-title fw-bold text-white mb-0 mt-1" id="modalCollegeName">College of Engineering and Technology - Chennai</h5>
               <div class="text-white text-opacity-75 small">
                 <i class="bi bi-person-fill"></i> Dean: <span id="modalDeanName" class="fw-semibold text-white">Dr. R. K. Narayanan</span> &bull; 
-                <i class="bi bi-envelope"></i> <span id="modalDeanEmail" class="text-white-50">dean.fet.blr@jeppiaaruniversity.ac.in</span>
+                <i class="bi bi-envelope"></i> <span id="modalDeanEmail" class="text-white-50">dean.fet.chennai@jeppiaaruniversity.ac.in</span>
               </div>
             </div>
           </div>
@@ -2265,7 +2265,7 @@
     <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
       <div class="modal-content border-0 shadow-lg">
         
-        <!-- Modal Header (User Theme #E1E6FF Blue) -->
+        <!-- Modal Header (Jeppiaar Olive Theme) -->
         <div class="kpi-modal-header d-flex align-items-center justify-content-between">
           <div class="d-flex align-items-center gap-3">
             <div class="kpi-modal-icon-badge" id="modalKpiIconBadge">
@@ -2274,7 +2274,7 @@
             <div>
               <div class="d-flex align-items-center gap-2 flex-wrap">
                 <span class="badge bg-primary text-white fw-bold" id="modalKpiBadgeCategory">EXECUTIVE KPI</span>
-                <span class="badge bg-light text-dark border" id="modalKpiFilterCampus">All Campuses (BLR &amp; KOCHI)</span>
+                <span class="badge bg-light text-dark border" id="modalKpiFilterCampus">All Campuses (Chennai &amp; KOCHI)</span>
                 <span class="badge bg-light text-dark border" id="modalKpiFilterPeriod">Current vs Previous AY Comparison</span>
               </div>
               <h4 class="modal-title fw-bold text-navy mb-0 mt-1" id="modalKpiTitle">Total Student Strength Comparison</h4>
@@ -2527,7 +2527,7 @@
   <div class="modal fade" id="ipiMethodologyModal" tabindex="-1" aria-labelledby="ipiMethodologyModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered">
       <div class="modal-content shadow-lg border-0">
-        <div class="modal-header" style="background-color: #e1e6ff; color: #1e1b4b;">
+        <div class="modal-header" style="background-color: #edf2e2; color: #384020;">
           <div>
             <h5 class="modal-title fw-bold" id="ipiMethodologyModalLabel">
               <i class="bi bi-calculator text-primary me-2"></i>Institutional Performance Index (IPI) Scoring Methodology
@@ -2648,7 +2648,7 @@
   <div class="modal fade" id="workflowDocumentViewerModal" tabindex="-1" aria-labelledby="workflowDocumentViewerModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
       <div class="modal-content border-0 shadow-lg">
-        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#0f172a; color:#fff;">
+        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#262c15; color:#fff;">
           <div class="d-flex align-items-center gap-3">
             <span class="badge bg-primary text-white px-2 py-1 font-monospace" id="docViewerBadge">#DOC-2026-9821</span>
             <div>
@@ -2698,7 +2698,7 @@
             <div class="p-3 bg-light rounded border mb-4">
               <h6 class="fw-bold text-navy mb-2"><i class="bi bi-check2-circle text-success me-1"></i> Budget Sanction Requisition Summary</h6>
               <p class="text-secondary small mb-2" id="docViewSummary" style="line-height: 1.6;">
-                Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Bangalore Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
+                Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Chennai Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
               </p>
               <ul class="small text-muted ps-3 mb-0" id="docViewChecklist">
                 <li>Campus Cultural Committee Recommendation: <strong>Approved &bull; Unanimous</strong></li>
@@ -2752,7 +2752,7 @@
   <div class="modal fade" id="createTicketModal" tabindex="-1" aria-labelledby="createTicketModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content border-0 shadow-lg">
-        <div class="drilldown-modal-header p-3 d-flex align-items-center justify-content-between" style="background:#0f172a; color:#fff;">
+        <div class="drilldown-modal-header p-3 d-flex align-items-center justify-content-between" style="background:#262c15; color:#fff;">
           <div class="d-flex align-items-center gap-2">
             <span class="badge bg-danger text-white"><i class="bi bi-ticket-detailed-fill me-1"></i> Executive ERP Ticket</span>
             <h5 class="m-0 fw-bold text-white fs-6" id="ticketModalTitle">Create Administrative Intervention Ticket</h5>
@@ -2766,7 +2766,7 @@
                 <span class="text-muted small">Generated Ticket Reference:</span>
                 <span class="badge bg-primary font-monospace" id="ticketRefCode">#TCK-2026-8941</span>
               </div>
-              <div class="small text-navy fw-bold" id="ticketTargetCollege">Faculty of Engineering and Technology - BLR</div>
+              <div class="small text-navy fw-bold" id="ticketTargetCollege">College of Engineering and Technology - Chennai</div>
               <div class="small text-muted" id="ticketAlertSummary">Fee Collection Realization Deficit Watch</div>
             </div>
 

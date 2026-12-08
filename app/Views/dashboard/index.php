@@ -64,7 +64,7 @@
                 <td class="fw-bold text-primary">#WF-9821 <i class="bi bi-box-arrow-up-right small text-muted ms-1"></i></td>
                 <td><span class="badge bg-light text-dark border">Finance</span></td>
                 <td>Annual Day Budget Sanction</td>
-                <td class="fw-semibold">FET BLR - Request to Sanction for 4 Lakhs Amount for Annual day</td>
+                <td class="fw-semibold">FET Chennai - Request to Sanction for 4 Lakhs Amount for Annual day</td>
                 <td>Dr. R. K. Narayanan (Dean)</td>
                 <td><span class="badge bg-primary bg-opacity-10 text-primary">Super Admin</span></td>
                 <td><span class="badge bg-danger">High</span></td>
@@ -133,14 +133,14 @@
             <span class="text-muted small d-none d-md-inline">&bull; Consolidated Institutional Performance Data Feed</span>
           </div>
 
-          <!-- 3 Comparison Views (Requirement 6: All Colleges, BLR vs KOCHI, Individual College) -->
+          <!-- 3 Comparison Views (Requirement 6: All Colleges, Chennai vs KOCHI, Individual College) -->
           <div class="d-flex align-items-center gap-2">
             <div class="view-mode-pill-group" id="groupComparisonViews">
               <button type="button" class="view-mode-pill active" id="btnViewAllColleges" onclick="window.setComparisonView('all')">
                 <i class="bi bi-grid-3x3-gap-fill"></i> All 10 Colleges
               </button>
               <button type="button" class="view-mode-pill" id="btnViewBlrVsKochi" onclick="window.setComparisonView('campus')">
-                <i class="bi bi-buildings-fill"></i> BLR vs KOCHI
+                <i class="bi bi-buildings-fill"></i> Chennai vs KOCHI
               </button>
               <button type="button" class="view-mode-pill" id="btnViewIndividual" onclick="window.setComparisonView('college')">
                 <i class="bi bi-building"></i> Individual College
@@ -187,8 +187,8 @@
               <i class="bi bi-geo-alt"></i> Campus Location
             </label>
             <select id="filterCampus" class="form-select form-select-sm">
-              <option value="ALL" selected>All Campuses (BLR &amp; KOCHI)</option>
-              <option value="BLR">Bangalore Campus (3 Faculties)</option>
+              <option value="ALL" selected>All Campuses (Chennai &amp; KOCHI)</option>
+              <option value="CHENNAI">Chennai Campus (3 Faculties)</option>
               <option value="KOCHI">Kochi Campus (7 Faculties)</option>
             </select>
           </div>
@@ -200,9 +200,9 @@
             </label>
             <select id="filterCollege" class="form-select form-select-sm">
               <option value="all" selected>All 10 Faculties</option>
-              <option value="1">FET - Engg &amp; Tech (BLR)</option>
-              <option value="2">FCOM - Commerce (BLR)</option>
-              <option value="3">FMS - Management Studies (BLR)</option>
+              <option value="1">FET - Engg &amp; Tech (Chennai)</option>
+              <option value="2">FCOM - Commerce (Chennai)</option>
+              <option value="3">FMS - Management Studies (Chennai)</option>
               <option value="4">FAC - Arts &amp; Commerce (KOC)</option>
               <option value="5">FAHSS - Humanities &amp; Social Sci (KOC)</option>
               <option value="6">FCD - Creative Arts &amp; Design (KOC)</option>
@@ -281,7 +281,7 @@
                     <span class="kpi-title">Total Student Strength</span>
                     
                   </div>
-                  <div class="kpi-icon-wrapper" style="background:#eff6ff; color:#2563eb;">
+                  <div class="kpi-icon-wrapper" style="background:#edf2e2; color:#384020;">
                     <i class="bi bi-mortarboard-fill"></i>
                   </div>
                 </div>
@@ -401,7 +401,7 @@
                     <span class="kpi-title">Research Publications</span>
                     
                   </div>
-                  <div class="kpi-icon-wrapper" style="background:#eff6ff; color:#3b82f6;">
+                  <div class="kpi-icon-wrapper" style="background:#fef5df; color:#c48a1a;">
                     <i class="bi bi-journal-richtext"></i>
                   </div>
                 </div>
@@ -503,19 +503,19 @@
         </section>
 
                 <!-- ----------------------------------------------------------------- -->
-        <!-- SECTION 1B: BLR VS KOCHI CONSOLIDATED INSTITUTIONAL COMPARISON    -->
+        <!-- SECTION 1B: CHENNAI VS KOCHI CONSOLIDATED INSTITUTIONAL COMPARISON -->
         <!-- ----------------------------------------------------------------- -->
         <section id="sectionCampusComparison" class="section-anchor mb-4">
           <div class="analytics-section-header">
             <div>
               <h2 class="section-title">
                 <span class="section-icon-box"><i class="bi bi-diagram-3-fill"></i></span>
-                Consolidated Institutional Comparison: Bangalore (BLR) vs Kochi (KOCHI) Campuses
+                Consolidated Institutional Comparison: Chennai vs Kochi (KOCHI) Campuses
               </h2>
               <p class="section-subtitle">Multi-vector institutional audit comparing student enrollment, academic outcomes, research, finance, and placement</p>
             </div>
             <div class="d-flex align-items-center gap-2">
-              <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle">BLR: 3 Faculties &bull; 10,210 Students</span>
+              <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle">Chennai: 3 Faculties &bull; 10,210 Students</span>
               <span class="badge bg-success bg-opacity-10 text-success border border-success-subtle">KOCHI: 7 Faculties &bull; 13,250 Students</span>
               <button type="button" class="btn btn-sm section-collapse-btn" data-bs-toggle="collapse" data-bs-target="#collapseCampusComparison" aria-expanded="true" title="Collapse/Expand Section">
                 <i class="bi bi-chevron-up me-1"></i><span class="collapse-label">Collapse</span>
@@ -531,7 +531,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Student Strength</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-dark">10,210</div>
                     </div>
                     <div class="text-end">
@@ -548,7 +548,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Pass Percentage</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-success">92.01%</div>
                     </div>
                     <div class="text-end">
@@ -556,7 +556,7 @@
                       <div class="fw-bold fs-5 text-primary">89.30%</div>
                     </div>
                   </div>
-                  <div class="text-xs text-muted mt-2 border-top pt-1">Delta: <strong>+2.71 pp</strong> BLR Advantage</div>
+                  <div class="text-xs text-muted mt-2 border-top pt-1">Delta: <strong>+2.71 pp</strong> Chennai Advantage</div>
                 </div>
               </div>
 
@@ -565,7 +565,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Fee Realization</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-dark">93.05%</div>
                     </div>
                     <div class="text-end">
@@ -582,7 +582,7 @@
                   <div class="text-xs text-muted fw-bold text-uppercase">Placement Rate &amp; Avg CTC</div>
                   <div class="d-flex justify-content-between align-items-center mt-2">
                     <div>
-                      <span class="badge bg-primary-subtle text-primary">BLR</span>
+                      <span class="badge bg-primary-subtle text-primary">Chennai</span>
                       <div class="fw-bold fs-5 text-success">91.25% <small class="fs-6 text-muted">(₹9.23L)</small></div>
                     </div>
                     <div class="text-end">
@@ -590,7 +590,7 @@
                       <div class="fw-bold fs-5 text-primary">87.15% <small class="fs-6 text-muted">(₹7.58L)</small></div>
                     </div>
                   </div>
-                  <div class="text-xs text-muted mt-2 border-top pt-1">Highest: <strong>₹52.0 LPA</strong> (FET-BLR)</div>
+                  <div class="text-xs text-muted mt-2 border-top pt-1">Highest: <strong>₹52.0 LPA</strong> (FET-Chennai)</div>
                 </div>
               </div>
             </div>
@@ -601,7 +601,7 @@
                 <div class="dashboard-card">
                   <div class="card-title-bar">
                     <h3 class="card-header-title">
-                      <i class="bi bi-bar-chart-line-fill text-primary"></i> Multi-Vector Performance Comparison: Bangalore vs Kochi Campuses
+                      <i class="bi bi-bar-chart-line-fill text-primary"></i> Multi-Vector Performance Comparison: Chennai vs Kochi Campuses
                     </h3>
                     <span class="card-header-badge bg-light text-dark border">Consolidated Metrics Normalized &bull; Click to Inspect</span>
                   </div>
@@ -932,10 +932,10 @@
                       <label for="selectFunnelCollege" class="text-xs text-muted mb-0 fw-semibold text-nowrap"><i class="bi bi-buildings"></i> College:</label>
                       <select id="selectFunnelCollege" class="form-select form-select-sm py-1 pe-4" style="min-width: 170px; font-size: 0.78rem;">
                         <option value="all">All Colleges Consolidated</option>
-                        <option value="1">FET - Engg &amp; Tech (BLR)</option>
+                        <option value="1">FET - Engg &amp; Tech (Chennai)</option>
                         <option value="2">CMS - Management Studies</option>
                         <option value="3">FCA - Computer Applications</option>
-                        <option value="4">FCOM - Commerce (BLR)</option>
+                        <option value="4">FCOM - Commerce (Chennai)</option>
                         <option value="5">FHS - Health Sciences</option>
                         <option value="6">SSA - Sciences &amp; Arts</option>
                         <option value="7">SOD - Design, Media &amp; Arts</option>
@@ -1078,8 +1078,8 @@
                     <label for="selectBiometricCollege" class="text-xs text-muted mb-0 fw-semibold text-nowrap"><i class="bi bi-buildings"></i> Faculty:</label>
                     <select id="selectBiometricCollege" class="form-select form-select-sm py-1 pe-4" style="min-width: 155px; font-size: 0.78rem;">
                       <option value="all">All Colleges Consolidated</option>
-                      <option value="1">FET - Engg &amp; Tech (BLR)</option>
-                      <option value="2">FCOM - Commerce (BLR)</option>
+                      <option value="1">FET - Engg &amp; Tech (Chennai)</option>
+                      <option value="2">FCOM - Commerce (Chennai)</option>
                       <option value="3">FMS - Management Studies</option>
                       <option value="4">FAC - Arts &amp; Commerce (KOC)</option>
                       <option value="5">FAHSS - Humanities &amp; Social Sci</option>
@@ -1266,7 +1266,7 @@
                     </li>
                     <li class="d-flex align-items-start gap-2">
                       <i class="bi bi-exclamation-circle text-warning mt-1"></i>
-                      <div><strong>SFR Governance:</strong> FCOM-BLR Student-Faculty Ratio at 23.16:1 requires sanctioning 14 additional faculty posts.</div>
+                      <div><strong>SFR Governance:</strong> FCOM-Chennai Student-Faculty Ratio at 23.16:1 requires sanctioning 14 additional faculty posts.</div>
                     </li>
                   </ul>
                 </div>

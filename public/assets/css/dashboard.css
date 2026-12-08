@@ -4,16 +4,21 @@
  */
 
 :root {
-  /* JAIN ERP Theme Palette */
-  --jain-navy: #1e1b4b;
-  --jain-navy-dark: #141138;
-  --jain-navy-light: #2e2870;
-  --jain-gold: #c28b24;
-  --jain-gold-dark: #92400e;
-  --jain-gold-light: #fef3c7;
-  --jain-purple: #3730a3;
-  --jain-purple-badge: #4338ca;
-  --jain-purple-light: #e0e7ff;
+  /* Jeppiaar University Logo Theme Palette (Olive Green & Warm Gold) */
+  --bs-primary: #384020;
+  --bs-primary-rgb: 56, 64, 32;
+  --bs-link-color: #384020;
+  --bs-link-hover-color: #262c15;
+
+  --jain-navy: #384020;
+  --jain-navy-dark: #262c15;
+  --jain-navy-light: #4d582c;
+  --jain-gold: #c48a1a;
+  --jain-gold-dark: #8c5f0b;
+  --jain-gold-light: #fef5df;
+  --jain-purple: #4d582c;
+  --jain-purple-badge: #5a6633;
+  --jain-purple-light: #edf2e2;
   
   --jain-green: #10b981;
   --jain-green-light: #d1fae5;
@@ -25,30 +30,85 @@
   --jain-red-text: #991b1b;
   --jain-red-border: #fecaca;
   
-  --jain-slate: #0284c7;
-  --jain-slate-light: #e0f2fe;
-  --jain-slate-text: #075985;
-  --jain-slate-border: #bae6fd;
+  --jain-slate: #c48a1a;
+  --jain-slate-light: #fef5df;
+  --jain-slate-text: #8c5f0b;
+  --jain-slate-border: #f5c467;
 
-  --jain-yellow: #f59e0b;
-  --jain-yellow-light: #fef3c7;
-  --jain-yellow-text: #92400e;
-  --jain-yellow-border: #fde68a;
+  --jain-yellow: #f5c467;
+  --jain-yellow-light: #fef5df;
+  --jain-yellow-text: #8c5f0b;
+  --jain-yellow-border: #f5c467;
 
   /* Neutrals */
-  --bg-slate: #f4f6f9;
+  --bg-slate: #f6f7f3;
   --bg-surface: #ffffff;
-  --border-subtle: #e2e8f0;
-  --border-strong: #cbd5e1;
+  --border-subtle: #e2e6da;
+  --border-strong: #cbd2bd;
   
-  --text-main: #0f172a;
-  --text-muted: #64748b;
-  --text-light: #94a3b8;
+  --text-main: #1a1f10;
+  --text-muted: #5c6352;
+  --text-light: #8d9480;
   
-  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
-  --card-shadow-hover: 0 10px 15px -3px rgba(30, 27, 75, 0.08), 0 4px 6px -2px rgba(30, 27, 75, 0.04);
+  --card-shadow: 0 1px 3px 0 rgba(56, 64, 32, 0.06), 0 1px 2px 0 rgba(56, 64, 32, 0.04);
+  --card-shadow-hover: 0 10px 15px -3px rgba(56, 64, 32, 0.10), 0 4px 6px -2px rgba(56, 64, 32, 0.05);
   --header-height: 60px;
   --sidebar-width: 58px;
+}
+
+/* Bootstrap Primary & Brand Utility Overrides mapped to Jeppiaar Logo */
+.btn-primary {
+  background-color: #384020 !important;
+  border-color: #384020 !important;
+  color: #ffffff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #262c15 !important;
+  border-color: #262c15 !important;
+  color: #ffffff !important;
+}
+.btn-outline-primary {
+  color: #384020 !important;
+  border-color: #384020 !important;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+  background-color: #384020 !important;
+  border-color: #384020 !important;
+  color: #ffffff !important;
+}
+.text-primary {
+  color: #384020 !important;
+}
+.bg-primary {
+  background-color: rgba(56, 64, 32, var(--bs-bg-opacity, 1)) !important;
+}
+.bg-primary.bg-opacity-10 {
+  background-color: rgba(56, 64, 32, 0.10) !important;
+}
+.bg-primary.bg-opacity-25 {
+  background-color: rgba(56, 64, 32, 0.25) !important;
+}
+.bg-primary-subtle {
+  background-color: #edf2e2 !important;
+  color: #384020 !important;
+}
+.border-primary {
+  border-color: #384020 !important;
+}
+.border-primary-subtle {
+  border-color: #cbd6b5 !important;
+}
+.text-purple {
+  color: #8c5f0b !important;
+}
+.alert-primary {
+  background-color: #f4f7ec !important;
+  border-color: #cbd6b5 !important;
+  color: #262c15 !important;
 }
 
 body {
@@ -87,17 +147,17 @@ body {
 }
 
 /* -------------------------------------------------------------------------- */
-/* JAIN TOP NAVIGATION BAR (THEME: #E1E6FF HEADER BLUE)                       */
+/* JEPPIAAR TOP NAVIGATION BAR (THEME: OLIVE & GOLD LOGO HARMONY)             */
 /* -------------------------------------------------------------------------- */
 .jain-topbar {
   height: var(--header-height);
-  background-color: #e1e6ff; /* Exact JAIN ERP theme color from specification */
-  color: #1e1b4b;
-  border-bottom: 1px solid #c7d2fe;
+  background-color: #edf2e2;
+  color: #384020;
+  border-bottom: 2px solid #d5dec2;
   position: sticky;
   top: 0;
   z-index: 1030;
-  box-shadow: 0 2px 8px rgba(30, 27, 75, 0.08);
+  box-shadow: 0 2px 8px rgba(56, 64, 32, 0.08);
 }
 
 .brand-wrapper {
@@ -159,7 +219,7 @@ body {
   font-size: 0.96rem;
   font-weight: 800;
   letter-spacing: 0.3px;
-  color: #1e1b4b;
+  color: #384020;
   line-height: 1.2;
   margin: 0;
   text-transform: uppercase;
@@ -168,7 +228,7 @@ body {
 .jain-subtitle-text {
   font-size: 0.72rem;
   font-weight: 700;
-  color: #3730a3;
+  color: #5a6633;
   letter-spacing: 0.5px;
   margin: 0;
   text-transform: uppercase;
@@ -177,9 +237,9 @@ body {
 /* Term selector in topbar */
 .term-selector-box {
   background: #ffffff;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #cbd6b5;
   border-radius: 6px;
-  color: #1e1b4b;
+  color: #384020;
   padding: 4px 10px;
   font-size: 0.78rem;
   font-weight: 600;
@@ -191,8 +251,8 @@ body {
   box-shadow: 0 1px 2px rgba(0,0,0,0.04);
 }
 .term-selector-box:hover {
-  background: #f8faff;
-  border-color: #a5b4fc;
+  background: #f7f9f2;
+  border-color: #9eae7e;
 }
 
 .topbar-action-icon {
@@ -201,7 +261,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #1e1b4b;
+  color: #384020;
   font-size: 17px;
   position: relative;
   cursor: pointer;
@@ -209,14 +269,14 @@ body {
   transition: background 0.15s;
 }
 .topbar-action-icon:hover {
-  background: rgba(30, 27, 75, 0.08);
+  background: rgba(56, 64, 32, 0.08);
 }
 
 .topbar-badge-purple {
   position: absolute;
   top: -2px;
   right: -4px;
-  background-color: var(--jain-purple-badge);
+  background-color: #c48a1a;
   color: #ffffff;
   font-size: 0.65rem;
   font-weight: 800;
@@ -236,8 +296,8 @@ body {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: #3b82f6;
-  border: 2px solid #ffffff;
+  background: #384020;
+  border: 2px solid #f5c467;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -252,13 +312,13 @@ body {
 .user-info-name {
   font-size: 0.82rem;
   font-weight: 800;
-  color: #1e1b4b;
+  color: #384020;
   letter-spacing: 0.2px;
 }
 .user-info-role {
   font-size: 0.66rem;
   font-weight: 700;
-  color: #3730a3;
+  color: #8c5f0b;
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
@@ -311,10 +371,10 @@ body {
   color: var(--jain-navy);
 }
 .subnav-pill.active {
-  background-color: #e0e7ff;
+  background-color: #edf2e2;
   color: var(--jain-navy);
   font-weight: 700;
-  border-color: #c7d2fe;
+  border-color: #cbd6b5;
 }
 
 /* Flash News Ribbon */
@@ -329,8 +389,8 @@ body {
 }
 
 .flash-news-badge {
-  background: var(--jain-purple);
-  color: #ffffff;
+  background: var(--jain-navy);
+  color: #f5c467;
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.5px;
@@ -727,14 +787,15 @@ body {
   text-transform: uppercase;
 }
 
+.campus-pill.chennai,
 .campus-pill.blr {
-  background-color: #dbeafe;
-  color: #1e40af;
+  background-color: #edf2e2;
+  color: #384020;
 }
 
 .campus-pill.kochi {
-  background-color: #d1fae5;
-  color: #065f46;
+  background-color: #fef5df;
+  color: #8c5f0b;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -772,7 +833,7 @@ body {
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background-color: #e0e7ff;
+  background-color: #edf2e2;
   color: var(--jain-navy);
   display: flex;
   align-items: center;
@@ -808,18 +869,18 @@ body {
 
 .kpi-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 24px -4px rgba(30, 27, 75, 0.12), 0 4px 6px -2px rgba(30, 27, 75, 0.05);
-  border-color: #3b82f6;
+  box-shadow: 0 12px 24px -4px rgba(56, 64, 32, 0.14), 0 4px 6px -2px rgba(56, 64, 32, 0.05);
+  border-color: #5a6633;
 }
 
 .kpi-click-hint {
   font-size: 0.68rem;
   font-weight: 700;
-  color: #2563eb;
-  background: #eff6ff;
+  color: #384020;
+  background: #f4f7ec;
   padding: 2px 8px;
   border-radius: 9999px;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #cbd6b5;
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -831,14 +892,14 @@ body {
 
 .kpi-card:hover .kpi-click-hint {
   opacity: 1;
-  background: #2563eb;
+  background: #384020;
   color: #ffffff;
-  border-color: #2563eb;
-  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.25);
+  border-color: #384020;
+  box-shadow: 0 2px 4px rgba(56, 64, 32, 0.25);
 }
 
 .kpi-card:hover .kpi-value-main {
-  color: #1d4ed8;
+  color: #4d582c;
 }
 
 .kpi-card-header {
@@ -1093,12 +1154,12 @@ body {
 }
 
 .drilldown-modal-header {
-  background: linear-gradient(135deg, var(--jain-navy) 0%, #1e3a8a 100%);
+  background: linear-gradient(135deg, #262c15 0%, #384020 58%, #4d582c 100%);
   color: #ffffff;
   border-top-left-radius: calc(var(--bs-modal-inner-border-radius) - 1px);
   border-top-right-radius: calc(var(--bs-modal-inner-border-radius) - 1px);
   padding: 11px 18px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 2px solid #c48a1a;
 }
 
 .drilldown-modal-header .btn-close {
@@ -1154,9 +1215,9 @@ body {
 }
 
 .drilldown-kpi-pill.active-pill {
-  background: #eff6ff;
-  border-color: #2563eb;
-  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.22);
+  background: #f4f7ec;
+  border-color: #384020;
+  box-shadow: 0 0 0 2px rgba(56, 64, 32, 0.22);
 }
 
 .drilldown-kpi-val {
@@ -1199,14 +1260,14 @@ body {
 }
 
 .drilldown-nav-tabs .nav-link:hover {
-  color: var(--primary-blue);
-  background: #f1f5f9;
+  color: #384020;
+  background: #f4f7ec;
 }
 
 .drilldown-nav-tabs .nav-link.active {
-  color: var(--primary-blue);
-  border-bottom-color: #2563eb;
-  background: #eff6ff;
+  color: #384020;
+  border-bottom-color: #c48a1a;
+  background: #f4f7ec;
   font-weight: 800;
 }
 
@@ -1315,9 +1376,9 @@ body {
 /* INTERACTIVE KPI CLICK-TO-COMPARE MODAL STYLES                              */
 /* ========================================================================== */
 .kpi-modal-header {
-  background-color: #e1e6ff; /* Theme blue requested by user */
-  color: #1e1b4b;
-  border-bottom: 1px solid #c7d2fe;
+  background-color: #edf2e2;
+  color: #384020;
+  border-bottom: 2px solid #cbd6b5;
   padding: 18px 24px;
 }
 
@@ -1326,13 +1387,13 @@ body {
   height: 48px;
   border-radius: 12px;
   background: #ffffff;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #cbd6b5;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 24px;
-  color: #2563eb;
-  box-shadow: 0 2px 6px rgba(30, 27, 75, 0.08);
+  color: #384020;
+  box-shadow: 0 2px 6px rgba(56, 64, 32, 0.08);
   flex-shrink: 0;
 }
 
@@ -1357,8 +1418,8 @@ body {
 }
 
 .kpi-macro-card.highlight {
-  border-color: #93c5fd;
-  background: linear-gradient(180deg, #f0f7ff 0%, #ffffff 100%);
+  border-color: #b4c296;
+  background: linear-gradient(180deg, #f4f7ec 0%, #ffffff 100%);
 }
 
 .kpi-macro-title {
@@ -1377,7 +1438,7 @@ body {
   font-size: 1.55rem;
   font-weight: 800;
   line-height: 1.15;
-  color: #1e1b4b;
+  color: #384020;
   letter-spacing: -0.3px;
 }
 
@@ -1400,12 +1461,12 @@ body {
 }
 
 .kpi-modal-tabs .nav-link:hover {
-  color: #1e1b4b;
+  color: #384020;
 }
 
 .kpi-modal-tabs .nav-link.active {
-  color: #1e1b4b;
-  border-bottom-color: #2563eb;
+  color: #384020;
+  border-bottom-color: #c48a1a;
   background: transparent;
 }
 
@@ -1520,9 +1581,9 @@ body {
   gap: 6px;
   font-size: 0.74rem;
   font-weight: 600;
-  color: #1e1b4b;
+  color: #384020;
   background: #ffffff;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #cbd6b5;
   border-radius: 9999px;
   padding: 4px 12px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
@@ -1547,14 +1608,15 @@ body {
 /* INSTITUTIONAL PERFORMANCE INDEX (IPI) WIDGET STYLES                        */
 /* -------------------------------------------------------------------------- */
 .ipi-score-badge {
-  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+  background: linear-gradient(135deg, #262c15 0%, #384020 100%);
   color: #ffffff;
   border-radius: 12px;
   padding: 18px 22px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  box-shadow: 0 4px 12px rgba(30, 27, 75, 0.15);
+  box-shadow: 0 4px 12px rgba(56, 64, 32, 0.18);
+  border-left: 4px solid #f5c467;
   margin-bottom: 16px;
   gap: 16px;
 }
@@ -1591,7 +1653,7 @@ body {
 .ipi-metric-bar-fill {
   height: 100%;
   border-radius: 6px;
-  background: #2563eb;
+  background: #4d582c;
   transition: width 0.6s ease;
 }
 
@@ -1617,9 +1679,9 @@ body {
 }
 
 .alert-filter-btn.active {
-  background: #1e1b4b;
+  background: #384020;
   color: #ffffff;
-  border-color: #1e1b4b;
+  border-color: #384020;
 }
 
 .alert-card-enhanced {
@@ -1678,12 +1740,12 @@ body {
 }
 
 .alert-action-box {
-  background: #f1f5f9;
-  border-left: 3px solid #2563eb;
+  background: #f4f7ec;
+  border-left: 3px solid #c48a1a;
   border-radius: 0 6px 6px 0;
   padding: 6px 10px;
   font-size: 0.74rem;
-  color: #1e293b;
+  color: #262c15;
   margin-top: 8px;
 }
 
@@ -1714,10 +1776,10 @@ body {
   transition: background-color 0.15s ease-in-out;
 }
 .clickable-wf-row:hover {
-  background-color: #eff6ff !important;
+  background-color: #f4f7ec !important;
 }
 .clickable-wf-row:hover td {
-  color: #1e3a8a;
+  color: #262c15;
 }
 #workflowApprovalModal .modal-content {
   border-radius: 14px;
@@ -1741,10 +1803,10 @@ body {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background-color: #2563eb;
-  color: #ffffff;
-  border: none;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.38);
+  background-color: #384020;
+  color: #f5c467;
+  border: 2px solid #f5c467;
+  box-shadow: 0 4px 14px rgba(56, 64, 32, 0.38);
   display: none;
   align-items: center;
   justify-content: center;
@@ -1753,9 +1815,9 @@ body {
   transition: all 0.25s ease;
 }
 #btnBackToTop:hover {
-  background-color: #1d4ed8;
+  background-color: #262c15;
   transform: translateY(-3px);
-  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.48);
+  box-shadow: 0 6px 18px rgba(56, 64, 32, 0.48);
 }
 
 /* Section Collapse Button */
@@ -1803,9 +1865,9 @@ body {
 }
 .view-mode-pill.active {
   background: #ffffff;
-  color: #1e3a8a;
+  color: #384020;
   font-weight: 700;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 1px 3px rgba(56, 64, 32, 0.12);
 }
 
 /* University Matrix Table Styles */

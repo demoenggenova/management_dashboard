@@ -6,7 +6,7 @@
               &copy; <?= date('Y') ?> <strong>Jeppiaar University</strong> &bull; NOVAPORTAL ERP Enterprise Analytics Suite. All Rights Reserved.
             </div>
             <div class="d-flex align-items-center gap-3 mt-2 mt-md-0">
-              <span>Bangalore Campus (3 Faculties) &bull; Kochi Campus (7 Faculties)</span>
+              <span>Chennai Campus (3 Faculties) &bull; Kochi Campus (7 Faculties)</span>
             </div>
           </div>
         </div>
@@ -22,12 +22,12 @@
       <div class="modal-content border-0 shadow-lg">
         
         <!-- Modal Header -->
-        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#1e1b4b; color:#fff;">
+        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#384020; color:#fff;">
           <div class="d-flex align-items-center gap-3">
             <span class="badge bg-warning text-dark px-2 py-1 fw-bold fs-6" id="wfModalId">#WF-9821</span>
             <div>
-              <h5 class="m-0 fw-bold text-white" id="wfModalTitle">FET BLR - Request to Sanction for 4 Lakhs Amount for Annual day</h5>
-              <div class="small text-white text-opacity-75" id="wfModalSubtitle">Faculty of Engineering and Technology - BLR (FET-BLR)</div>
+              <h5 class="m-0 fw-bold text-white" id="wfModalTitle">FET Chennai - Request to Sanction for 4 Lakhs Amount for Annual day</h5>
+              <div class="small text-white text-opacity-75" id="wfModalSubtitle">College of Engineering and Technology - Chennai (FET-Chennai)</div>
             </div>
           </div>
           <div class="d-flex align-items-center gap-2">
@@ -69,7 +69,7 @@
           <div class="p-3 mb-3 bg-white rounded border shadow-sm">
             <h6 class="fw-bold text-navy mb-2"><i class="bi bi-chat-left-text text-primary me-2"></i> Query Details &amp; Justification Note</h6>
             <p class="text-muted mb-2" id="wfModalQueryText" style="line-height: 1.6; font-size: 0.92rem;">
-              Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Bangalore Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
+              Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Chennai Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
             </p>
             <div class="d-flex align-items-center gap-2 text-muted small pt-2 border-top">
               <span><i class="bi bi-clock me-1"></i> Submission Date: <strong id="wfModalCreated">17-11-2026</strong></span>
@@ -86,10 +86,10 @@
             </div>
 
             <!-- Embedded Document Preview Card -->
-            <div class="p-3 rounded border position-relative" style="background-color: #fafbfc; border-left: 4px solid #1e40af !important;">
+            <div class="p-3 rounded border position-relative" style="background-color: #fafbfc; border-left: 4px solid #384020 !important;">
               <div class="d-flex align-items-center justify-content-between border-bottom pb-2 mb-2 flex-wrap gap-2">
                 <div>
-                  <strong class="text-navy" id="wfDocName">FET_BLR_Annual_Day_Sanction_Requisition_4Lakhs.pdf</strong>
+                  <strong class="text-navy" id="wfDocName">FET_Chennai_Annual_Day_Sanction_Requisition_4Lakhs.pdf</strong>
                   <div class="text-muted small">File size: 2.8 MB &bull; ERP Secure Vault Document #DOC-2026-9821</div>
                 </div>
                 <div class="d-flex align-items-center gap-2">
@@ -107,7 +107,7 @@
                   <div class="text-muted small">Statutory Academic Moderation &amp; Authentication Clearance Docket</div>
                 </div>
                 <div class="row g-2 py-1">
-                  <div class="col-sm-6"><strong>College:</strong> <span id="wfDocCollege">Faculty of Engineering and Technology (BLR)</span></div>
+                  <div class="col-sm-6"><strong>College:</strong> <span id="wfDocCollege">College of Engineering and Technology (Chennai)</span></div>
                   <div class="col-sm-6"><strong>Academic Year / Sem:</strong> 2026-2027 &bull; Odd Semester</div>
                   <div class="col-sm-6"><strong>Verification Status:</strong> <span class="badge bg-success bg-opacity-10 text-success fw-bold">Board of Examiners 100% Cleared</span></div>
                   <div class="col-sm-6"><strong>Audit Category:</strong> Statutory Moderation Sign-Off</div>
@@ -164,15 +164,15 @@
             <img src="<?= base_url('assets/images/jeppiaar-emblem.png') ?>" alt="Jeppiaar University Emblem" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,0.25);">
             <div>
               <div class="d-flex align-items-center gap-2 flex-wrap">
-                <span class="badge bg-warning text-dark fw-bold" id="modalCollegeCode">FET-BLR</span>
-                <span class="badge bg-light text-primary" id="modalCampusBadge">Bangalore Campus</span>
+                <span class="badge bg-warning text-dark fw-bold" id="modalCollegeCode">FET-Chennai</span>
+                <span class="badge bg-light text-primary" id="modalCampusBadge">Chennai Campus</span>
                 <span class="badge bg-secondary bg-opacity-25 text-white" id="modalEstYear">Est. 2005</span>
                 <span class="badge bg-info text-dark fw-bold" id="modalActiveModuleBadge"><i class="bi bi-clock-history me-1"></i> Attendance Drill-Down</span>
               </div>
-              <h5 class="modal-title fw-bold text-white mb-0 mt-1" id="modalCollegeName">Faculty of Engineering and Technology - BLR</h5>
+              <h5 class="modal-title fw-bold text-white mb-0 mt-1" id="modalCollegeName">College of Engineering and Technology - Chennai</h5>
               <div class="text-white text-opacity-75 small">
                 <i class="bi bi-person-fill"></i> Dean: <span id="modalDeanName" class="fw-semibold text-white">Dr. R. K. Narayanan</span> &bull; 
-                <i class="bi bi-envelope"></i> <span id="modalDeanEmail" class="text-white-50">dean.fet.blr@jeppiaaruniversity.ac.in</span>
+                <i class="bi bi-envelope"></i> <span id="modalDeanEmail" class="text-white-50">dean.fet.chennai@jeppiaaruniversity.ac.in</span>
               </div>
             </div>
           </div>
@@ -677,7 +677,7 @@
     <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
       <div class="modal-content border-0 shadow-lg">
         
-        <!-- Modal Header (User Theme #E1E6FF Blue) -->
+        <!-- Modal Header (Jeppiaar Olive Theme) -->
         <div class="kpi-modal-header d-flex align-items-center justify-content-between">
           <div class="d-flex align-items-center gap-3">
             <div class="kpi-modal-icon-badge" id="modalKpiIconBadge">
@@ -686,7 +686,7 @@
             <div>
               <div class="d-flex align-items-center gap-2 flex-wrap">
                 <span class="badge bg-primary text-white fw-bold" id="modalKpiBadgeCategory">EXECUTIVE KPI</span>
-                <span class="badge bg-light text-dark border" id="modalKpiFilterCampus">All Campuses (BLR &amp; KOCHI)</span>
+                <span class="badge bg-light text-dark border" id="modalKpiFilterCampus">All Campuses (Chennai &amp; KOCHI)</span>
                 <span class="badge bg-light text-dark border" id="modalKpiFilterPeriod">Current vs Previous AY Comparison</span>
               </div>
               <h4 class="modal-title fw-bold text-navy mb-0 mt-1" id="modalKpiTitle">Total Student Strength Comparison</h4>
@@ -939,7 +939,7 @@
   <div class="modal fade" id="ipiMethodologyModal" tabindex="-1" aria-labelledby="ipiMethodologyModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered">
       <div class="modal-content shadow-lg border-0">
-        <div class="modal-header" style="background-color: #e1e6ff; color: #1e1b4b;">
+        <div class="modal-header" style="background-color: #edf2e2; color: #384020;">
           <div>
             <h5 class="modal-title fw-bold" id="ipiMethodologyModalLabel">
               <i class="bi bi-calculator text-primary me-2"></i>Institutional Performance Index (IPI) Scoring Methodology
@@ -1060,7 +1060,7 @@
   <div class="modal fade" id="workflowDocumentViewerModal" tabindex="-1" aria-labelledby="workflowDocumentViewerModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
       <div class="modal-content border-0 shadow-lg">
-        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#0f172a; color:#fff;">
+        <div class="drilldown-modal-header d-flex align-items-center justify-content-between p-3" style="background:#262c15; color:#fff;">
           <div class="d-flex align-items-center gap-3">
             <span class="badge bg-primary text-white px-2 py-1 font-monospace" id="docViewerBadge">#DOC-2026-9821</span>
             <div>
@@ -1110,7 +1110,7 @@
             <div class="p-3 bg-light rounded border mb-4">
               <h6 class="fw-bold text-navy mb-2"><i class="bi bi-check2-circle text-success me-1"></i> Budget Sanction Requisition Summary</h6>
               <p class="text-secondary small mb-2" id="docViewSummary" style="line-height: 1.6;">
-                Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Bangalore Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
+                Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Chennai Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.
               </p>
               <ul class="small text-muted ps-3 mb-0" id="docViewChecklist">
                 <li>Campus Cultural Committee Recommendation: <strong>Approved &bull; Unanimous</strong></li>
@@ -1164,7 +1164,7 @@
   <div class="modal fade" id="createTicketModal" tabindex="-1" aria-labelledby="createTicketModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content border-0 shadow-lg">
-        <div class="drilldown-modal-header p-3 d-flex align-items-center justify-content-between" style="background:#0f172a; color:#fff;">
+        <div class="drilldown-modal-header p-3 d-flex align-items-center justify-content-between" style="background:#262c15; color:#fff;">
           <div class="d-flex align-items-center gap-2">
             <span class="badge bg-danger text-white"><i class="bi bi-ticket-detailed-fill me-1"></i> Executive ERP Ticket</span>
             <h5 class="m-0 fw-bold text-white fs-6" id="ticketModalTitle">Create Administrative Intervention Ticket</h5>
@@ -1178,7 +1178,7 @@
                 <span class="text-muted small">Generated Ticket Reference:</span>
                 <span class="badge bg-primary font-monospace" id="ticketRefCode">#TCK-2026-8941</span>
               </div>
-              <div class="small text-navy fw-bold" id="ticketTargetCollege">Faculty of Engineering and Technology - BLR</div>
+              <div class="small text-navy fw-bold" id="ticketTargetCollege">College of Engineering and Technology - Chennai</div>
               <div class="small text-muted" id="ticketAlertSummary">Fee Collection Realization Deficit Watch</div>
             </div>
 

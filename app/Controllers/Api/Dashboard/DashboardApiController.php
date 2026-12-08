@@ -68,7 +68,7 @@ class DashboardApiController extends BaseController
 
         if (empty($campuses)) {
             $campuses = [
-                ['campus_id' => 1, 'campus_code' => 'BLR', 'campus_name' => 'Bangalore Global Campus', 'total_colleges' => 3],
+                ['campus_id' => 1, 'campus_code' => 'CHENNAI', 'campus_name' => 'Chennai Global Campus', 'total_colleges' => 3],
                 ['campus_id' => 2, 'campus_code' => 'KOCHI', 'campus_name' => 'Kochi Coastal Knowledge Campus', 'total_colleges' => 7]
             ];
         }
@@ -130,7 +130,7 @@ class DashboardApiController extends BaseController
     {
         $collegeId = (int) $this->request->getGet('college_id');
         if ($collegeId <= 0) {
-            $collegeId = 1; // Default to FET-BLR
+            $collegeId = 1; // Default to FET-Chennai
         }
 
         $filters = $this->analyticsService->normalizeFilters($this->request->getGet());

@@ -9,33 +9,33 @@ window.NovaPortalData = (function () {
 
   // Master Roster of All 10 Institutional Faculties
   const COLLEGES = [
-    { id: 1, code: 'FET-BLR', name: 'Faculty of Engineering and Technology - BLR', shortName: 'FET Bangalore', campus: 'BLR', category: 'Engineering', est: 2005, dean: 'Dr. R. K. Narayanan', email: 'dean.fet.blr@jeppiaaruniversity.ac.in' },
-    { id: 2, code: 'FCOM-BLR', name: 'Faculty of Commerce - BLR', shortName: 'FCOM Bangalore', campus: 'BLR', category: 'Commerce', est: 2008, dean: 'Dr. Meera Vasudevan', email: 'dean.fcom.blr@jeppiaaruniversity.ac.in' },
-    { id: 3, code: 'FMS-BLR', name: 'Faculty of Management Studies - BLR', shortName: 'FMS Bangalore', campus: 'BLR', category: 'Management', est: 2006, dean: 'Dr. Arvind Swaminathan', email: 'dean.fms.blr@jeppiaaruniversity.ac.in' },
-    { id: 4, code: 'FAC-KOC', name: 'Faculty of Applied Computing - Kochi', shortName: 'FAC Kochi', campus: 'KOCHI', category: 'Applied Computing', est: 2014, dean: 'Dr. George Mathew', email: 'dean.fac.koc@jeppiaaruniversity.ac.in' },
-    { id: 5, code: 'FAHSS-KOC', name: 'Faculty of Arts, Humanities and Social Sciences - Kochi', shortName: 'FAHSS Kochi', campus: 'KOCHI', category: 'Humanities', est: 2012, dean: 'Dr. Ananya Roy', email: 'dean.fahss.koc@jeppiaaruniversity.ac.in' },
-    { id: 6, code: 'FCD-KOC', name: 'Faculty of Creativity and Design - Kochi', shortName: 'FCD Kochi', campus: 'KOCHI', category: 'Design', est: 2016, dean: 'Prof. Rajesh Varier', email: 'dean.fcd.koc@jeppiaaruniversity.ac.in' },
-    { id: 7, code: 'FMS-KOC', name: 'Faculty of Management Studies - Kochi', shortName: 'FMS Kochi', campus: 'KOCHI', category: 'Management', est: 2013, dean: 'Dr. K. S. Pillai', email: 'dean.fms.koc@jeppiaaruniversity.ac.in' },
-    { id: 8, code: 'FCOM-KOC', name: 'Faculty of Commerce - Kochi', shortName: 'FCOM Kochi', campus: 'KOCHI', category: 'Commerce', est: 2013, dean: 'Dr. Jacob Abraham', email: 'dean.fcom.koc@jeppiaaruniversity.ac.in' },
-    { id: 9, code: 'FET-KOC', name: 'Faculty of Engineering and Technology - Kochi', shortName: 'FET Kochi', campus: 'KOCHI', category: 'Engineering', est: 2011, dean: 'Dr. Suresh Kumar N.', email: 'dean.fet.koc@jeppiaaruniversity.ac.in' },
-    { id: 10, code: 'FBAS-KOC', name: 'Faculty of Basic and Applied Sciences - Kochi', shortName: 'FBAS Kochi', campus: 'KOCHI', category: 'Basic Sciences', est: 2015, dean: 'Dr. Sujatha Nair', email: 'dean.fbas.koc@jeppiaaruniversity.ac.in' }
+    { id: 1, code: 'FET-Chennai', name: 'College of Engineering and Technology - Chennai', shortName: 'FET Chennai', campus: 'CHENNAI', category: 'Engineering', est: 2005, dean: 'Dr. R. K. Narayanan', email: 'dean.fet.chennai@jeppiaaruniversity.ac.in' },
+    { id: 2, code: 'FCOM-Chennai', name: 'College of Commerce - Chennai', shortName: 'FCOM Chennai', campus: 'CHENNAI', category: 'Commerce', est: 2008, dean: 'Dr. Meera Vasudevan', email: 'dean.fcom.chennai@jeppiaaruniversity.ac.in' },
+    { id: 3, code: 'FMS-Chennai', name: 'College of Management Studies - Chennai', shortName: 'FMS Chennai', campus: 'CHENNAI', category: 'Management', est: 2006, dean: 'Dr. Arvind Swaminathan', email: 'dean.fms.chennai@jeppiaaruniversity.ac.in' },
+    { id: 4, code: 'FAC-KOC', name: 'College of Applied Computing - Kochi', shortName: 'FAC Kochi', campus: 'KOCHI', category: 'Applied Computing', est: 2014, dean: 'Dr. George Mathew', email: 'dean.fac.koc@jeppiaaruniversity.ac.in' },
+    { id: 5, code: 'FAHSS-KOC', name: 'College of Arts, Humanities and Social Sciences - Kochi', shortName: 'FAHSS Kochi', campus: 'KOCHI', category: 'Humanities', est: 2012, dean: 'Dr. Ananya Roy', email: 'dean.fahss.koc@jeppiaaruniversity.ac.in' },
+    { id: 6, code: 'FCD-KOC', name: 'College of Creativity and Design - Kochi', shortName: 'FCD Kochi', campus: 'KOCHI', category: 'Design', est: 2016, dean: 'Prof. Rajesh Varier', email: 'dean.fcd.koc@jeppiaaruniversity.ac.in' },
+    { id: 7, code: 'FMS-KOC', name: 'College of Management Studies - Kochi', shortName: 'FMS Kochi', campus: 'KOCHI', category: 'Management', est: 2013, dean: 'Dr. K. S. Pillai', email: 'dean.fms.koc@jeppiaaruniversity.ac.in' },
+    { id: 8, code: 'FCOM-KOC', name: 'College of Commerce - Kochi', shortName: 'FCOM Kochi', campus: 'KOCHI', category: 'Commerce', est: 2013, dean: 'Dr. Jacob Abraham', email: 'dean.fcom.koc@jeppiaaruniversity.ac.in' },
+    { id: 9, code: 'FET-KOC', name: 'College of Engineering and Technology - Kochi', shortName: 'FET Kochi', campus: 'KOCHI', category: 'Engineering', est: 2011, dean: 'Dr. Suresh Kumar N.', email: 'dean.fet.koc@jeppiaaruniversity.ac.in' },
+    { id: 10, code: 'FBAS-KOC', name: 'College of Basic and Applied Sciences - Kochi', shortName: 'FBAS Kochi', campus: 'KOCHI', category: 'Basic Sciences', est: 2015, dean: 'Dr. Sujatha Nair', email: 'dean.fbas.koc@jeppiaaruniversity.ac.in' }
   ];
 
     // Comprehensive Department Breakdown for ALL 10 Faculties
   const DEPARTMENTS = {
-    1: [ // FET-BLR
+    1: [ // FET-Chennai
       { id: 101, code: 'FET-CSE', name: 'Computer Science & Engineering', hod: 'Dr. S. K. Gupta', appeared: 1480, passed: 1410, failed: 70, arrears1: 42, arrears2: 20, arrearsMore: 8, arrears: 70, passPct: 95.27, distinction: 590, firstClass: 680 },
       { id: 102, code: 'FET-AI-DS', name: 'Artificial Intelligence & Data Science', hod: 'Dr. Priya Mani', appeared: 850, passed: 805, failed: 45, arrears1: 28, arrears2: 12, arrearsMore: 5, arrears: 45, passPct: 94.71, distinction: 340, firstClass: 390 },
       { id: 103, code: 'FET-ECE', name: 'Electronics & Communication Engineering', hod: 'Dr. V. Raman', appeared: 920, passed: 825, failed: 95, arrears1: 56, arrears2: 26, arrearsMore: 13, arrears: 95, passPct: 89.67, distinction: 240, firstClass: 460 },
       { id: 104, code: 'FET-ME', name: 'Mechanical & Automation Engineering', hod: 'Dr. M. S. Joshi', appeared: 820, passed: 715, failed: 105, arrears1: 60, arrears2: 30, arrearsMore: 15, arrears: 105, passPct: 87.20, distinction: 160, firstClass: 420 },
       { id: 105, code: 'FET-CE', name: 'Civil & Environmental Engineering', hod: 'Dr. T. Natarajan', appeared: 650, passed: 555, failed: 95, arrears1: 54, arrears2: 27, arrearsMore: 14, arrears: 95, passPct: 85.38, distinction: 90, firstClass: 290 }
     ],
-    2: [ // FCOM-BLR
+    2: [ // FCOM-Chennai
       { id: 201, code: 'FCOM-ACC', name: 'Accounting & Financial Forensics', hod: 'Dr. Rekha Sundaram', appeared: 1350, passed: 1260, failed: 90, arrears1: 54, arrears2: 24, arrearsMore: 12, arrears: 90, passPct: 93.33, distinction: 420, firstClass: 680 },
       { id: 202, code: 'FCOM-BF', name: 'Banking, Insurance & FinTech', hod: 'Dr. N. K. Murthy', appeared: 980, passed: 895, failed: 85, arrears1: 50, arrears2: 23, arrearsMore: 12, arrears: 85, passPct: 91.33, distinction: 290, firstClass: 490 },
       { id: 203, code: 'FCOM-TAX', name: 'International Taxation & Regulatory Law', hod: 'Dr. S. Gopal', appeared: 750, passed: 660, failed: 90, arrears1: 56, arrears2: 23, arrearsMore: 11, arrears: 90, passPct: 88.00, distinction: 200, firstClass: 310 }
     ],
-    3: [ // FMS-BLR
+    3: [ // FMS-Chennai
       { id: 301, code: 'FMS-MKT', name: 'Marketing & Digital Strategy', hod: 'Dr. Alok Verma', appeared: 720, passed: 688, failed: 32, arrears1: 20, arrears2: 8, arrearsMore: 4, arrears: 32, passPct: 95.56, distinction: 290, firstClass: 340 },
       { id: 302, code: 'FMS-FIN', name: 'Corporate Finance & Investment Banking', hod: 'Dr. Shalini Sengupta', appeared: 680, passed: 645, failed: 35, arrears1: 22, arrears2: 9, arrearsMore: 4, arrears: 35, passPct: 94.85, distinction: 270, firstClass: 320 },
       { id: 303, code: 'FMS-HR', name: 'Human Resource Management & OB', hod: 'Dr. Preeti Shenoy', appeared: 450, passed: 428, failed: 22, arrears1: 14, arrears2: 6, arrearsMore: 2, arrears: 22, passPct: 95.11, distinction: 160, firstClass: 230 },
@@ -692,7 +692,7 @@ window.NovaPortalData = (function () {
         detTot: collegeAttendance.reduce((acc, c) => acc + (c.det || 0), 0),
         monthlyTrend: {
           months: ['July 2026', 'August 2026', 'September 2026', 'October 2026', 'November 2026 (Curr)'],
-          blr: [87.40, 86.60, 85.90, 86.20, Number(((collegeAttendance.filter(c => c.campus === 'BLR').reduce((acc, c) => acc + (c.pct * c.total), 0)) / (collegeAttendance.filter(c => c.campus === 'BLR').reduce((acc, c) => acc + c.total, 0) || 1)).toFixed(2))],
+          blr: [87.40, 86.60, 85.90, 86.20, Number(((collegeAttendance.filter(c => c.campus === 'CHENNAI').reduce((acc, c) => acc + (c.pct * c.total), 0)) / (collegeAttendance.filter(c => c.campus === 'CHENNAI').reduce((acc, c) => acc + c.total, 0) || 1)).toFixed(2))],
           kochi: [86.80, 85.80, 84.70, 85.10, Number(((collegeAttendance.filter(c => c.campus === 'KOCHI').reduce((acc, c) => acc + (c.pct * c.total), 0)) / (collegeAttendance.filter(c => c.campus === 'KOCHI').reduce((acc, c) => acc + c.total, 0) || 1)).toFixed(2))],
           overall: [87.10, 86.20, 85.30, 85.65, overallAttPct],
           threshold: 75.0
@@ -936,8 +936,8 @@ window.NovaPortalData = (function () {
       student_strength: {
         title: 'Total Student Strength',
         icon: 'bi-mortarboard-fill',
-        iconBg: '#eff6ff',
-        iconColor: '#2563eb',
+        iconBg: '#edf2e2',
+        iconColor: '#384020',
         unit: 'Students',
         currPeriod: currAY,
         prevPeriod: prevAY,
@@ -1303,8 +1303,8 @@ window.NovaPortalData = (function () {
       research_publications: {
         title: 'Research Publications & Intellectual Property',
         icon: 'bi-journal-richtext',
-        iconBg: '#eff6ff',
-        iconColor: '#3b82f6',
+        iconBg: '#fef5df',
+        iconColor: '#c48a1a',
         unit: 'Publications',
         currPeriod: currAY,
         prevPeriod: prevAY,
@@ -1391,7 +1391,7 @@ window.NovaPortalData = (function () {
           { label: 'Current Placement Rate', val: cKpis.placement_percentage.current + '%', sub: 'Batch ' + currAY, color: 'text-purple' },
           { label: 'Previous Placement Rate', val: cKpis.placement_percentage.previous + '%', sub: 'Batch ' + prevAY, color: 'text-muted' },
           { label: 'Placement Rate Gain', val: '+' + (cKpis.placement_percentage.current - cKpis.placement_percentage.previous).toFixed(2) + '%', sub: 'YoY Batch Growth', color: 'text-success' },
-          { label: 'Highest Salary CTC', val: '52.00 LPA', sub: 'FET Bangalore Super Dream', color: 'text-success' },
+          { label: 'Highest Salary CTC', val: '52.00 LPA', sub: 'FET Chennai Super Dream', color: 'text-success' },
           { label: 'Average Salary CTC', val: '8.65 LPA', sub: '+10.9% vs Prev Batch', color: 'text-primary' }
         ],
         overviewChart: {
@@ -1528,10 +1528,10 @@ window.NovaPortalData = (function () {
   }
 
   // --------------------------------------------------------------------------
-  // CONSOLIDATED INSTITUTIONAL COMPARISON: BLR VS KOCHI (Requirement 4)
+  // CONSOLIDATED INSTITUTIONAL COMPARISON: CHENNAI VS KOCHI (Requirement 4)
   // --------------------------------------------------------------------------
   function getCampusComparisonData() {
-    const blrColleges = COLLEGES.filter(c => c.campus === 'BLR');
+    const blrColleges = COLLEGES.filter(c => c.campus === 'CHENNAI');
     const kochiColleges = COLLEGES.filter(c => c.campus === 'KOCHI');
 
     const aggregateCampus = (cols, name, code) => {
@@ -1595,7 +1595,7 @@ window.NovaPortalData = (function () {
       };
     };
 
-    const blr = aggregateCampus(blrColleges, 'Bangalore Campus', 'BLR');
+    const blr = aggregateCampus(blrColleges, 'Chennai Campus', 'CHENNAI');
     const kochi = aggregateCampus(kochiColleges, 'Kochi Campus', 'KOCHI');
 
     return {

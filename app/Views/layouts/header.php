@@ -41,7 +41,7 @@
         <div class="brand-wrapper d-flex align-items-center gap-3">
           <img src="<?= base_url('assets/images/jeppiaar-logo.png') ?>" alt="Jeppiaar University" class="jeppiaar-topbar-logo" style="height: 42px; width: auto; max-width: 175px; object-fit: contain; border-radius: 4px; background: #ffffff; padding: 2px 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
           <div>
-            <h1 class="jain-title-text" style="font-size: 0.95rem; font-weight: 800; color: #1e1b4b; line-height: 1.2; margin: 0;">JEPPIAAR UNIVERSITY</h1>
+            <h1 class="jain-title-text" style="font-size: 0.95rem; font-weight: 800; color: #384020; line-height: 1.2; margin: 0;">JEPPIAAR UNIVERSITY</h1>
             <p class="jain-subtitle-text mb-0" style="font-size: 0.70rem; font-weight: 600; color: #475569; letter-spacing: 0.2px;">INSTITUTIONAL PERFORMANCE &amp; ANALYTICS &bull; ALL 10 CONSTITUENT FACULTIES</p>
           </div>
         </div>
@@ -98,7 +98,7 @@
         <!-- Horizontal Tabs -->
         <div class="subnav-tabs">
           <a href="#sectionKpis" class="subnav-pill active"><i class="bi bi-house-door"></i> Overview &amp; Ledger</a>
-          <a href="#sectionCampusComparison" class="subnav-pill"><i class="bi bi-buildings"></i> BLR vs KOCHI</a>
+          <a href="#sectionCampusComparison" class="subnav-pill"><i class="bi bi-buildings"></i> Chennai vs KOCHI</a>
           <a href="#sectionAcademic" class="subnav-pill"><i class="bi bi-mortarboard"></i> Academics</a>
           <a href="#sectionFinance" class="subnav-pill"><i class="bi bi-cash-stack"></i> Finance</a>
           <a href="#sectionResearch" class="subnav-pill"><i class="bi bi-journal-text"></i> Research</a>

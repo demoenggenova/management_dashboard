@@ -39,7 +39,7 @@ class Dashboard extends BaseController
 
         if (empty($campuses)) {
             $campuses = [
-                ['campus_id' => 1, 'campus_code' => 'BLR', 'campus_name' => 'Bangalore Global Campus', 'total_colleges' => 3],
+                ['campus_id' => 1, 'campus_code' => 'CHENNAI', 'campus_name' => 'Chennai Global Campus', 'total_colleges' => 3],
                 ['campus_id' => 2, 'campus_code' => 'KOCHI', 'campus_name' => 'Kochi Coastal Knowledge Campus', 'total_colleges' => 7]
             ];
         }

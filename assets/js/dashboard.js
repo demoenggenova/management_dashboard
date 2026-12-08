@@ -51,23 +51,25 @@ document.addEventListener('DOMContentLoaded', function () {
     placementCtc: null
   };
 
-  // Color Palette matching JAIN Standards
+  // Color Palette matching Jeppiaar University Logo (Olive Green & Warm Gold)
   const THEME = {
-    jainNavy: '#1e1b4b',
-    primaryBlue: '#1e3a8a',
-    accentBlue: '#2563eb',
-    accentCyan: '#06b6d4',
+    jainNavy: '#384020',
+    primaryBlue: '#384020',
+    accentBlue: '#5a6633',
+    accentCyan: '#c48a1a',
+    currAyBlue: '#384020',
+    prevAySlate: '#94a3b8',
     successGreen: '#10b981',
-    warningAmber: '#f59e0b',
+    warningAmber: '#f5c467',
     dangerRose: '#ef4444',
-    purple: '#3730a3',
-    purpleBadge: '#4338ca',
-    slateDark: '#0f172a',
-    slateMuted: '#64748b',
-    borderSubtle: '#e2e8f0',
-    gridLine: '#f1f5f9',
-    campusBlr: '#1e40af',
-    campusKochi: '#059669'
+    purple: '#4d582c',
+    purpleBadge: '#6b7a3b',
+    slateDark: '#262c15',
+    slateMuted: '#5c6352',
+    borderSubtle: '#e2e6da',
+    gridLine: '#f1f3ec',
+    campusBlr: '#384020',
+    campusKochi: '#c48a1a'
   };
 
   // --------------------------------------------------------------------------
@@ -450,7 +452,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if (params.data.id) return parseInt(params.data.id, 10);
     }
 
-    // 2. Resolve from category name or series name (e.g. 'FET-BLR', 'FET Bangalore')
+    // 2. Resolve from category name or series name (e.g. 'FET-Chennai', 'FET Chennai')
     const testName = (params.name || params.seriesName || '').trim();
     if (testName) {
       const colleges = window.NovaPortalData.COLLEGES;
@@ -465,8 +467,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // 3. Resolve from campus token
-    if (testName.toUpperCase() === 'BLR' || testName.toUpperCase().includes('BANGALORE')) {
-      return 1; // FET-BLR
+    if (testName.toUpperCase() === 'CHENNAI' || testName.toUpperCase().includes('CHENNAI')) {
+      return 1; // FET-Chennai
     }
     if (testName.toUpperCase() === 'KOCHI' || testName.toUpperCase().includes('KOCHI')) {
       return 4; // FAC-KOC
@@ -586,7 +588,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (nameEl) nameEl.textContent = col.name;
     if (badgeEl) badgeEl.textContent = col.code;
-    if (campusEl) campusEl.textContent = col.campus === 'BLR' ? 'Bangalore Campus' : 'Kochi Campus';
+    if (campusEl) campusEl.textContent = col.campus === 'CHENNAI' ? 'Chennai Campus' : 'Kochi Campus';
     if (estEl) estEl.textContent = `Est. ${col.est}`;
     if (deanEl) deanEl.textContent = col.dean;
     if (emailEl) {
@@ -989,11 +991,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (titleEl) titleEl.textContent = `${data.title} Comparison`;
     if (iconEl) iconEl.className = `bi ${data.icon}`;
     if (iconBadge) {
-      iconBadge.style.backgroundColor = data.iconBg || '#eff6ff';
-      iconBadge.style.color = data.iconColor || '#2563eb';
+      iconBadge.style.backgroundColor = data.iconBg || '#edf2e2';
+      iconBadge.style.color = data.iconColor || '#384020';
     }
     if (catEl) catEl.textContent = `EXECUTIVE KPI • ${data.unit.toUpperCase()}`;
-    if (filterCampusEl) filterCampusEl.textContent = `Campus: ${state.campus === 'ALL' ? 'All (BLR & KOCHI)' : state.campus}`;
+    if (filterCampusEl) filterCampusEl.textContent = `Campus: ${state.campus === 'ALL' ? 'All (Chennai & KOCHI)' : state.campus}`;
     if (filterPeriodEl) filterPeriodEl.textContent = `${data.currPeriod} vs ${data.prevPeriod}`;
     if (subtitleEl) subtitleEl.textContent = `Audited ERP comparisons across ${data.colleges.length} constituent faculties`;
 
@@ -1182,7 +1184,7 @@ document.addEventListener('DOMContentLoaded', function () {
           name: c.currName,
           type: 'bar',
           barWidth: 18,
-          itemStyle: { color: '#2563eb', borderRadius: [4, 4, 0, 0] },
+          itemStyle: { color: '#384020', borderRadius: [4, 4, 0, 0] },
           data: c.curr
         }
       ]
@@ -1276,7 +1278,7 @@ document.addEventListener('DOMContentLoaded', function () {
           name: data.currPeriod,
           type: 'bar',
           barWidth: 12,
-          itemStyle: { color: '#2563eb', borderRadius: [0, 4, 4, 0] },
+          itemStyle: { color: '#384020', borderRadius: [0, 4, 4, 0] },
           data: currValues
         }
       ]
@@ -1372,8 +1374,8 @@ document.addEventListener('DOMContentLoaded', function () {
         smooth: true,
         symbol: 'circle',
         symbolSize: 8,
-        itemStyle: { color: '#2563eb' },
-        lineStyle: { width: 3, color: '#2563eb' },
+        itemStyle: { color: '#384020' },
+        lineStyle: { width: 3, color: '#384020' },
         areaStyle: {
           color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
             { offset: 0, color: 'rgba(37, 99, 235, 0.35)' },
@@ -1575,7 +1577,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
   // --------------------------------------------------------------------------
-  // SECTION 1B: BLR VS KOCHI CONSOLIDATED COMPARISON CHART (Requirement 4)
+  // SECTION 1B: CHENNAI VS KOCHI CONSOLIDATED COMPARISON CHART (Requirement 4)
   // --------------------------------------------------------------------------
   function renderCampusComparisonCharts() {
     if (!charts.campusComparison) return;
@@ -1622,7 +1624,7 @@ document.addEventListener('DOMContentLoaded', function () {
           items.forEach(it => {
             html += `<div class="d-flex align-items-center justify-content-between gap-3 small"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${it.color};margin-right:5px;"></span>${it.seriesName}: <strong>${it.value}</strong></div>`;
           });
-          const b = items.find(i => i.seriesName.includes('Bangalore'));
+          const b = items.find(i => i.seriesName.includes('Chennai'));
           const k = items.find(i => i.seriesName.includes('Kochi'));
           if (b && k) {
             const diff = (b.value - k.value).toFixed(2);
@@ -1633,7 +1635,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       },
       legend: {
-        data: ['Bangalore Campus (BLR - 3 Faculties)', 'Kochi Campus (KOCHI - 7 Faculties)'],
+        data: ['Chennai Campus (3 Faculties)', 'Kochi Campus (KOCHI - 7 Faculties)'],
         top: 5,
         textStyle: { fontWeight: 600, fontSize: 11.5 }
       },
@@ -1649,11 +1651,11 @@ document.addEventListener('DOMContentLoaded', function () {
       },
       series: [
         {
-          name: 'Bangalore Campus (BLR - 3 Faculties)',
+          name: 'Chennai Campus (3 Faculties)',
           type: 'bar',
           barWidth: 20,
           cursor: 'pointer',
-          itemStyle: { color: '#1e3a8a', borderRadius: [4, 4, 0, 0] },
+          itemStyle: { color: '#384020', borderRadius: [4, 4, 0, 0] },
           label: { show: true, position: 'top', formatter: '{c}', fontSize: 10, fontWeight: 700 },
           data: blrValues
         },
@@ -1662,7 +1664,7 @@ document.addEventListener('DOMContentLoaded', function () {
           type: 'bar',
           barWidth: 20,
           cursor: 'pointer',
-          itemStyle: { color: '#059669', borderRadius: [4, 4, 0, 0] },
+          itemStyle: { color: '#c48a1a', borderRadius: [4, 4, 0, 0] },
           label: { show: true, position: 'top', formatter: '{c}', fontSize: 10, fontWeight: 700 },
           data: kochiValues
         }
@@ -1926,7 +1928,7 @@ document.addEventListener('DOMContentLoaded', function () {
           type: 'bar',
           barWidth: 8,
           cursor: 'pointer',
-          itemStyle: { color: '#0284c7', borderRadius: [0, 3, 3, 0] },
+          itemStyle: { color: '#c48a1a', borderRadius: [0, 3, 3, 0] },
           data: colleges.map(c => ({ value: c.passPct3yr ? c.passPct3yr[1] : (c.prevPassPct || Number((c.passPct - 1.8).toFixed(2))), collegeId: c.id })).reverse()
         },
         {
@@ -2146,7 +2148,7 @@ document.addEventListener('DOMContentLoaded', function () {
           type: 'bar',
           barWidth: 8,
           cursor: 'pointer',
-          itemStyle: { color: '#93c5fd', borderRadius: [0, 3, 3, 0] },
+          itemStyle: { color: '#f5c467', borderRadius: [0, 3, 3, 0] },
           data: colleges.map(c => ({ value: c.demand, collegeId: c.id })).reverse()
         },
         {
@@ -2170,7 +2172,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // 2. Monthly Collection Run-Rate: College-Wise Analysis (Last 6 Months)
     if (charts.financeMonthlyTrend) {
       const allMonths = ['Jun 2026', 'Jul 2026', 'Aug 2026', 'Sep 2026', 'Oct 2026', 'Nov 2026'];
-      const collegeColors = ['#1e3a8a', '#2563eb', '#0284c7', '#0891b2', '#0d9488', '#059669', '#16a34a', '#d97706', '#ea580c', '#dc2626'];
+      const collegeColors = ['#384020', '#5a6633', '#7d8c47', '#c48a1a', '#d97706', '#059669', '#0d9488', '#6b7a3b', '#8c5f0b', '#475569'];
 
       const seriesList = colleges.map((c, idx) => {
         const factor = c.collected / (colleges.reduce((acc, x) => acc + x.collected, 0) || 1);
@@ -2251,10 +2253,10 @@ document.addEventListener('DOMContentLoaded', function () {
           label: { show: true, position: 'outside', formatter: '{b}\n{d}%', fontSize: 10.5, fontWeight: 700 },
           labelLine: { length: 12, length2: 8 },
           data: [
-            { value: 1610000000, name: 'Online NetBanking / UPI', itemStyle: { color: '#1e3a8a' } },
-            { value: 798000000, name: 'ERP Integrated Gateway', itemStyle: { color: '#0284c7' } },
-            { value: 432000000, name: 'NEFT / RTGS Challan', itemStyle: { color: '#10b981' } },
-            { value: 135000000, name: 'POS Counter / DD', itemStyle: { color: '#f59e0b' } }
+            { value: 1610000000, name: 'Online NetBanking / UPI', itemStyle: { color: '#384020' } },
+            { value: 798000000, name: 'ERP Integrated Gateway', itemStyle: { color: '#5a6633' } },
+            { value: 432000000, name: 'NEFT / RTGS Challan', itemStyle: { color: '#c48a1a' } },
+            { value: 135000000, name: 'POS Counter / DD', itemStyle: { color: '#f5c467' } }
           ]
         }]
       }, true);
@@ -2352,7 +2354,7 @@ document.addEventListener('DOMContentLoaded', function () {
             name: 'Patents Filed',
             type: 'bar',
             barWidth: 12,
-            itemStyle: { color: '#0284c7', borderRadius: [4, 4, 0, 0] },
+            itemStyle: { color: '#5a6633', borderRadius: [4, 4, 0, 0] },
             data: colleges.map(c => ({ value: c.filed, collegeId: c.id }))
           },
           {
@@ -2408,7 +2410,7 @@ document.addEventListener('DOMContentLoaded', function () {
             name: 'Published Papers',
             type: 'bar',
             barWidth: 14,
-            itemStyle: { color: '#1e3a8a', borderRadius: [4, 4, 0, 0] },
+            itemStyle: { color: '#384020', borderRadius: [4, 4, 0, 0] },
             data: colleges.map(c => ({ value: c.unique, collegeId: c.id }))
           },
           {
@@ -2416,8 +2418,8 @@ document.addEventListener('DOMContentLoaded', function () {
             type: 'line',
             yAxisIndex: 1,
             symbolSize: 6,
-            lineStyle: { width: 3, color: '#10b981' },
-            itemStyle: { color: '#10b981' },
+            lineStyle: { width: 3, color: '#c48a1a' },
+            itemStyle: { color: '#c48a1a' },
             data: colleges.map(c => {
               const fac = window.NovaPortalData.INSTITUTIONAL_DATA[c.id].faculty;
               return Math.round(fac.total * (fac.researchActive / 100));
@@ -2568,7 +2570,7 @@ document.addEventListener('DOMContentLoaded', function () {
             stack: 'cadreMekko',
             barWidth: 26,
             cursor: 'pointer',
-            itemStyle: { color: '#1e3a8a' },
+            itemStyle: { color: '#384020' },
             data: mekkoColleges.map(c => ({ value: c.ugPct, collegeId: c.id }))
           },
           {
@@ -2577,7 +2579,7 @@ document.addEventListener('DOMContentLoaded', function () {
             stack: 'cadreMekko',
             barWidth: 26,
             cursor: 'pointer',
-            itemStyle: { color: '#06b6d4' },
+            itemStyle: { color: '#6b7a3b' },
             data: mekkoColleges.map(c => ({ value: c.pgPct, collegeId: c.id }))
           },
           {
@@ -2586,7 +2588,7 @@ document.addEventListener('DOMContentLoaded', function () {
             stack: 'cadreMekko',
             barWidth: 26,
             cursor: 'pointer',
-            itemStyle: { color: '#6366f1', borderRadius: [4, 4, 0, 0] },
+            itemStyle: { color: '#c48a1a', borderRadius: [4, 4, 0, 0] },
             data: mekkoColleges.map(c => ({ value: c.phdPct, collegeId: c.id }))
           }
         ]
@@ -2634,7 +2636,7 @@ document.addEventListener('DOMContentLoaded', function () {
           ];
         }
 
-        const colors = ['#1e3a8a', '#2563eb', '#0284c7', '#059669', '#10b981'];
+        const colors = ['#384020', '#4d582c', '#6b7a3b', '#c48a1a', '#f5c467'];
 
         let seriesList = [];
         let titles = [];
@@ -2644,7 +2646,7 @@ document.addEventListener('DOMContentLoaded', function () {
             text: 'Current AY (2026-27) Admissions Funnel',
             left: 'center',
             top: 5,
-            textStyle: { fontSize: 13, fontWeight: 'bold', color: '#1e3a8a' }
+            textStyle: { fontSize: 13, fontWeight: 'bold', color: '#384020' }
           }];
           seriesList = [{
             name: 'AY 2026-27 (Current)',
@@ -2662,7 +2664,7 @@ document.addEventListener('DOMContentLoaded', function () {
           }];
         } else if (yearMode === '2year') {
           titles = [
-            { text: 'Current AY (2026-27)', left: '25%', top: 5, textAlign: 'center', textStyle: { fontSize: 12.5, fontWeight: 'bold', color: '#1e3a8a' } },
+            { text: 'Current AY (2026-27)', left: '25%', top: 5, textAlign: 'center', textStyle: { fontSize: 12.5, fontWeight: 'bold', color: '#384020' } },
             { text: 'Previous AY (2025-26)', left: '75%', top: 5, textAlign: 'center', textStyle: { fontSize: 12.5, fontWeight: 'bold', color: '#64748b' } }
           ];
           seriesList = [
@@ -2697,8 +2699,8 @@ document.addEventListener('DOMContentLoaded', function () {
           ];
         } else { // 3year
           titles = [
-            { text: 'Current (2026-27)', left: '17%', top: 5, textAlign: 'center', textStyle: { fontSize: 11, fontWeight: 'bold', color: '#1e3a8a' } },
-            { text: 'Last Year (2025-26)', left: '50%', top: 5, textAlign: 'center', textStyle: { fontSize: 11, fontWeight: 'bold', color: '#0284c7' } },
+            { text: 'Current (2026-27)', left: '17%', top: 5, textAlign: 'center', textStyle: { fontSize: 11, fontWeight: 'bold', color: '#384020' } },
+            { text: 'Last Year (2025-26)', left: '50%', top: 5, textAlign: 'center', textStyle: { fontSize: 11, fontWeight: 'bold', color: '#c48a1a' } },
             { text: '2 Yrs Ago (2024-25)', left: '83%', top: 5, textAlign: 'center', textStyle: { fontSize: 11, fontWeight: 'bold', color: '#64748b' } }
           ];
           seriesList = [
@@ -2839,7 +2841,7 @@ document.addEventListener('DOMContentLoaded', function () {
           type: 'bar',
           stack: 'cadre',
           barWidth: 16,
-          itemStyle: { color: '#1e3a8a' },
+          itemStyle: { color: '#384020' },
           data: colleges.map(c => ({ value: c.prof, collegeId: c.id }))
         },
         {
@@ -2847,7 +2849,7 @@ document.addEventListener('DOMContentLoaded', function () {
           type: 'bar',
           stack: 'cadre',
           barWidth: 16,
-          itemStyle: { color: '#0284c7' },
+          itemStyle: { color: '#6b7a3b' },
           data: colleges.map(c => ({ value: c.assoc, collegeId: c.id }))
         },
         {
@@ -2855,7 +2857,7 @@ document.addEventListener('DOMContentLoaded', function () {
           type: 'bar',
           stack: 'cadre',
           barWidth: 16,
-          itemStyle: { color: '#93c5fd', borderRadius: [4, 4, 0, 0] },
+          itemStyle: { color: '#f5c467', borderRadius: [4, 4, 0, 0] },
           data: colleges.map(c => ({ value: c.asst, collegeId: c.id }))
         }
       ]
@@ -2990,8 +2992,8 @@ document.addEventListener('DOMContentLoaded', function () {
     if (charts.attendanceTrend) {
       const months = ['Jul 2026', 'Aug 2026', 'Sep 2026', 'Oct 2026', 'Nov 2026'];
       const collegeColors = [
-        '#1e3a8a', '#2563eb', '#0284c7', '#0891b2', '#0d9488',
-        '#059669', '#16a34a', '#d97706', '#ea580c', '#dc2626'
+        '#384020', '#5a6633', '#7d8c47', '#c48a1a', '#d97706',
+        '#059669', '#0d9488', '#6b7a3b', '#8c5f0b', '#475569'
       ];
 
       const allColSeries = colleges.map((c, idx) => {
@@ -3138,7 +3140,7 @@ document.addEventListener('DOMContentLoaded', function () {
           detail: {
             valueAnimation: true,
             formatter: '{value}%',
-            color: targetRate >= 85 ? '#059669' : (targetRate >= 75 ? '#2563eb' : '#dc2626'),
+            color: targetRate >= 85 ? '#384020' : (targetRate >= 75 ? '#c48a1a' : '#dc2626'),
             fontSize: 22,
             fontWeight: 'bold',
             offsetCenter: [0, '40%']
@@ -3321,14 +3323,14 @@ document.addEventListener('DOMContentLoaded', function () {
             name: 'Highest Package (LPA)',
             type: 'bar',
             barWidth: 12,
-            itemStyle: { color: '#0284c7', borderRadius: [4, 4, 0, 0] },
+            itemStyle: { color: '#384020', borderRadius: [4, 4, 0, 0] },
             data: colleges.map(c => ({ value: c.high, collegeId: c.id }))
           },
           {
             name: 'Average Package (LPA)',
             type: 'bar',
             barWidth: 12,
-            itemStyle: { color: '#10b981', borderRadius: [4, 4, 0, 0] },
+            itemStyle: { color: '#c48a1a', borderRadius: [4, 4, 0, 0] },
             data: colleges.map(c => ({ value: c.avg, collegeId: c.id }))
           }
         ]
@@ -3456,7 +3458,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <span class="badge ${al.severity === 'critical' ? 'bg-danger' : (al.severity === 'high' ? 'bg-warning text-dark' : 'bg-primary')}" style="font-size:0.68rem;text-transform:uppercase;">
                   ${al.categoryLabel}
                 </span>
-                <strong style="font-size:0.85rem;color:#1e1b4b;">${al.name} (${al.code})</strong>
+                <strong style="font-size:0.85rem;color:#384020;">${al.name} (${al.code})</strong>
                 <span class="campus-pill ${al.campus.toLowerCase()}">${al.campus}</span>
               </div>
               <span class="badge bg-light text-dark border fw-bold" style="font-size:0.72rem;">${al.badge}</span>
@@ -3601,8 +3603,8 @@ document.addEventListener('DOMContentLoaded', function () {
 const WORKFLOW_DATA = {
   'WF-9821': {
     id: '#WF-9821',
-    title: 'FET BLR - Request to Sanction for 4 Lakhs Amount for Annual day',
-    subtitle: 'Faculty of Engineering and Technology - BLR (FET-BLR)',
+    title: 'FET Chennai - Request to Sanction for 4 Lakhs Amount for Annual day',
+    subtitle: 'College of Engineering and Technology - Chennai (FET-Chennai)',
     module: 'Finance',
     reporter: 'Dr. R. K. Narayanan (Dean)',
     assignee: 'Super Admin',
@@ -3610,15 +3612,15 @@ const WORKFLOW_DATA = {
     priorityClass: 'bg-danger',
     created: '17-11-2026',
     updatedBy: 'Finance Officer',
-    queryText: 'Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Bangalore Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.',
-    docName: 'FET_BLR_Annual_Day_Sanction_Requisition_4Lakhs.pdf',
-    docCollege: 'Faculty of Engineering and Technology (BLR)',
+    queryText: 'Dean FET submitted formal budget sanction requisition for ₹4,00,000 (Rupees Four Lakhs only) towards the upcoming Institutional Annual Day Celebration 2026-27 at Chennai Campus. Requisition covers stage infrastructure, sound acoustics, guest felicitations, and student merit awards. Recommended by Campus Cultural Committee and submitted for Super Admin executive approval.',
+    docName: 'FET_Chennai_Annual_Day_Sanction_Requisition_4Lakhs.pdf',
+    docCollege: 'College of Engineering and Technology (Chennai)',
     docRemarks: 'Finance Advisory: Budget allocation verified against Institutional Annual Cultural Day provisions. Within permissible departmental ceiling.'
   },
   'WF-9815': {
     id: '#WF-9815',
     title: 'Institutional Fee Concession & Scholarship Clearance',
-    subtitle: 'Faculty of Management Studies - Kochi (FMS-KOC)',
+    subtitle: 'College of Management Studies - Kochi (FMS-KOC)',
     module: 'Finance',
     reporter: 'Dr. K. S. Pillai (Dean)',
     assignee: 'Super Admin',
@@ -3628,13 +3630,13 @@ const WORKFLOW_DATA = {
     updatedBy: 'Accounts Officer',
     queryText: 'Formal sanction request for disbursing ₹14,20,000 across 28 eligible students under the Jeppiaar University Merit-cum-Means Institutional Concession Scheme. Finance committee preliminary audit verified parent income ceilings and minimum 8.0 CGPA criteria.',
     docName: 'FMS_Kochi_Scholarship_Disbursement_Sanction_2026.pdf',
-    docCollege: 'Faculty of Management Studies (Kochi)',
+    docCollege: 'College of Management Studies (Kochi)',
     docRemarks: 'Finance Advisory: Total sanction within allocated institutional budget ceiling of ₹18.0 Lakhs.'
   },
   'WF-9804': {
     id: '#WF-9804',
     title: 'Sanction for 4 Associate Professors (AI & Cloud)',
-    subtitle: 'Faculty of Applied Computing - Kochi (FAC-KOC)',
+    subtitle: 'College of Applied Computing - Kochi (FAC-KOC)',
     module: 'HR & Faculty',
     reporter: 'Dr. George Mathew (Dean)',
     assignee: 'Super Admin',
@@ -3644,13 +3646,13 @@ const WORKFLOW_DATA = {
     updatedBy: 'Registrar Office',
     queryText: 'Student-to-faculty ratio in MSc Artificial Intelligence and Cloud Computing has risen to 22:1 due to increased intake. Requesting executive approval to release appointment orders for 4 shortlisted Associate Professors following selection committee interviews on 10-Nov-2026.',
     docName: 'FAC_Associate_Professors_Sanction_Dossier_Nov2026.pdf',
-    docCollege: 'Faculty of Applied Computing (Kochi)',
+    docCollege: 'College of Applied Computing (Kochi)',
     docRemarks: 'Selection Committee Report: All 4 candidates hold Ph.D. degrees with minimum 8 Scopus-indexed papers.'
   },
   'WF-9799': {
     id: '#WF-9799',
     title: 'Publication Incentive for 12 Scopus Q1 Journals',
-    subtitle: 'Faculty of Engineering and Technology - Kochi (FET-KOC)',
+    subtitle: 'College of Engineering and Technology - Kochi (FET-KOC)',
     module: 'Research',
     reporter: 'Dr. Suresh Kumar N. (Dean)',
     assignee: 'Super Admin',
@@ -3660,7 +3662,7 @@ const WORKFLOW_DATA = {
     updatedBy: 'Dean Research',
     queryText: 'Verification docket for faculty research publication incentives covering 12 Q1 Scopus journal papers with first-author affiliation to Jeppiaar University. Cumulative cash incentive of ₹3,60,000 recommended per University Research Incentive Policy 2026.',
     docName: 'FET_Kochi_Scopus_Q1_Incentive_Audit_Report.pdf',
-    docCollege: 'Faculty of Engineering and Technology (Kochi)',
+    docCollege: 'College of Engineering and Technology (Kochi)',
     docRemarks: 'Dean Research Endorsement: Turnitin similarity indices verified < 10% with zero self-citation anomalies.'
   }
 };
@@ -3775,7 +3777,7 @@ window.downloadWorkflowDocument = function () {
 
   const toast = document.createElement('div');
   toast.className = 'alert alert-primary position-fixed shadow-lg d-flex align-items-center gap-2';
-  toast.style.cssText = 'bottom: 24px; right: 24px; z-index: 99999; min-width: 350px; border-left: 5px solid #2563eb; animation: fadeIn 0.3s;';
+  toast.style.cssText = 'bottom: 24px; right: 24px; z-index: 99999; min-width: 350px; border-left: 5px solid #384020; animation: fadeIn 0.3s;';
   toast.innerHTML = `
     <i class="bi bi-file-earmark-pdf-fill text-danger fs-3"></i>
     <div>

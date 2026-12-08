@@ -826,16 +826,16 @@ class DashboardAnalyticsService
     protected function getFallbackColleges($campus = 'ALL', array $selected = [])
     {
         $all = [
-            ['college_id' => 1, 'college_code' => 'FET-BLR', 'college_name' => 'Faculty of Engineering and Technology - BLR', 'short_name' => 'FET Bangalore', 'campus_code' => 'BLR', 'faculty_category' => 'Engineering', 'established_year' => 2005],
-            ['college_id' => 2, 'college_code' => 'FCOM-BLR', 'college_name' => 'Faculty of Commerce - BLR', 'short_name' => 'FCOM Bangalore', 'campus_code' => 'BLR', 'faculty_category' => 'Commerce', 'established_year' => 2008],
-            ['college_id' => 3, 'college_code' => 'FMS-BLR', 'college_name' => 'Faculty of Management Studies - BLR', 'short_name' => 'FMS Bangalore', 'campus_code' => 'BLR', 'faculty_category' => 'Management', 'established_year' => 2006],
-            ['college_id' => 4, 'college_code' => 'FAC-KOC', 'college_name' => 'Faculty of Applied Computing - Kochi', 'short_name' => 'FAC Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Applied Computing', 'established_year' => 2014],
-            ['college_id' => 5, 'college_code' => 'FAHSS-KOC', 'college_name' => 'Faculty of Arts, Humanities and Social Sciences - Kochi', 'short_name' => 'FAHSS Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Humanities', 'established_year' => 2012],
-            ['college_id' => 6, 'college_code' => 'FCD-KOC', 'college_name' => 'Faculty of Creativity and Design - Kochi', 'short_name' => 'FCD Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Design', 'established_year' => 2016],
-            ['college_id' => 7, 'college_code' => 'FMS-KOC', 'college_name' => 'Faculty of Management Studies - Kochi', 'short_name' => 'FMS Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Management', 'established_year' => 2013],
-            ['college_id' => 8, 'college_code' => 'FCOM-KOC', 'college_name' => 'Faculty of Commerce - Kochi', 'short_name' => 'FCOM Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Commerce', 'established_year' => 2013],
-            ['college_id' => 9, 'college_code' => 'FET-KOC', 'college_name' => 'Faculty of Engineering and Technology - Kochi', 'short_name' => 'FET Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Engineering', 'established_year' => 2011],
-            ['college_id' => 10, 'college_code' => 'FBAS-KOC', 'college_name' => 'Faculty of Basic and Applied Sciences - Kochi', 'short_name' => 'FBAS Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Basic Sciences', 'established_year' => 2015]
+            ['college_id' => 1, 'college_code' => 'FET-Chennai', 'college_name' => 'College of Engineering and Technology - Chennai', 'short_name' => 'FET Chennai', 'campus_code' => 'CHENNAI', 'faculty_category' => 'Engineering', 'established_year' => 2005],
+            ['college_id' => 2, 'college_code' => 'FCOM-Chennai', 'college_name' => 'College of Commerce - Chennai', 'short_name' => 'FCOM Chennai', 'campus_code' => 'CHENNAI', 'faculty_category' => 'Commerce', 'established_year' => 2008],
+            ['college_id' => 3, 'college_code' => 'FMS-Chennai', 'college_name' => 'College of Management Studies - Chennai', 'short_name' => 'FMS Chennai', 'campus_code' => 'CHENNAI', 'faculty_category' => 'Management', 'established_year' => 2006],
+            ['college_id' => 4, 'college_code' => 'FAC-KOC', 'college_name' => 'College of Applied Computing - Kochi', 'short_name' => 'FAC Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Applied Computing', 'established_year' => 2014],
+            ['college_id' => 5, 'college_code' => 'FAHSS-KOC', 'college_name' => 'College of Arts, Humanities and Social Sciences - Kochi', 'short_name' => 'FAHSS Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Humanities', 'established_year' => 2012],
+            ['college_id' => 6, 'college_code' => 'FCD-KOC', 'college_name' => 'College of Creativity and Design - Kochi', 'short_name' => 'FCD Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Design', 'established_year' => 2016],
+            ['college_id' => 7, 'college_code' => 'FMS-KOC', 'college_name' => 'College of Management Studies - Kochi', 'short_name' => 'FMS Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Management', 'established_year' => 2013],
+            ['college_id' => 8, 'college_code' => 'FCOM-KOC', 'college_name' => 'College of Commerce - Kochi', 'short_name' => 'FCOM Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Commerce', 'established_year' => 2013],
+            ['college_id' => 9, 'college_code' => 'FET-KOC', 'college_name' => 'College of Engineering and Technology - Kochi', 'short_name' => 'FET Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Engineering', 'established_year' => 2011],
+            ['college_id' => 10, 'college_code' => 'FBAS-KOC', 'college_name' => 'College of Basic and Applied Sciences - Kochi', 'short_name' => 'FBAS Kochi', 'campus_code' => 'KOCHI', 'faculty_category' => 'Basic Sciences', 'established_year' => 2015]
         ];
 
         return array_values(array_filter($all, function ($c) use ($campus, $selected) {
@@ -964,11 +964,11 @@ class DashboardAnalyticsService
     protected function calculateFallbackAcademic(array $colleges, $yearId)
     {
         $comparison = [
-            ['college_id' => 3, 'college_code' => 'FMS-BLR', 'short_name' => 'FMS Bangalore', 'campus_code' => 'BLR', 'appeared_students' => 2210, 'passed_students' => 2085, 'failed_students' => 125, 'arrear_students' => 95, 'pass_percentage' => 94.34, 'prev_semester_pass_pct' => 92.50],
+            ['college_id' => 3, 'college_code' => 'FMS-Chennai', 'short_name' => 'FMS Chennai', 'campus_code' => 'CHENNAI', 'appeared_students' => 2210, 'passed_students' => 2085, 'failed_students' => 125, 'arrear_students' => 95, 'pass_percentage' => 94.34, 'prev_semester_pass_pct' => 92.50],
             ['college_id' => 6, 'college_code' => 'FCD-KOC', 'short_name' => 'FCD Kochi', 'campus_code' => 'KOCHI', 'appeared_students' => 1160, 'passed_students' => 1085, 'failed_students' => 75, 'arrear_students' => 62, 'pass_percentage' => 93.53, 'prev_semester_pass_pct' => 91.80],
             ['college_id' => 7, 'college_code' => 'FMS-KOC', 'short_name' => 'FMS Kochi', 'campus_code' => 'KOCHI', 'appeared_students' => 1830, 'passed_students' => 1710, 'failed_students' => 120, 'arrear_students' => 98, 'pass_percentage' => 93.44, 'prev_semester_pass_pct' => 91.20],
-            ['college_id' => 2, 'college_code' => 'FCOM-BLR', 'short_name' => 'FCOM Bangalore', 'campus_code' => 'BLR', 'appeared_students' => 3080, 'passed_students' => 2815, 'failed_students' => 265, 'arrear_students' => 210, 'pass_percentage' => 91.40, 'prev_semester_pass_pct' => 89.40],
-            ['college_id' => 1, 'college_code' => 'FET-BLR', 'short_name' => 'FET Bangalore', 'campus_code' => 'BLR', 'appeared_students' => 4720, 'passed_students' => 4310, 'failed_students' => 410, 'arrear_students' => 365, 'pass_percentage' => 91.31, 'prev_semester_pass_pct' => 89.80],
+            ['college_id' => 2, 'college_code' => 'FCOM-Chennai', 'short_name' => 'FCOM Chennai', 'campus_code' => 'CHENNAI', 'appeared_students' => 3080, 'passed_students' => 2815, 'failed_students' => 265, 'arrear_students' => 210, 'pass_percentage' => 91.40, 'prev_semester_pass_pct' => 89.40],
+            ['college_id' => 1, 'college_code' => 'FET-Chennai', 'short_name' => 'FET Chennai', 'campus_code' => 'CHENNAI', 'appeared_students' => 4720, 'passed_students' => 4310, 'failed_students' => 410, 'arrear_students' => 365, 'pass_percentage' => 91.31, 'prev_semester_pass_pct' => 89.80],
             ['college_id' => 4, 'college_code' => 'FAC-KOC', 'short_name' => 'FAC Kochi', 'campus_code' => 'KOCHI', 'appeared_students' => 1940, 'passed_students' => 1765, 'failed_students' => 175, 'arrear_students' => 148, 'pass_percentage' => 90.98, 'prev_semester_pass_pct' => 88.50],
             ['college_id' => 8, 'college_code' => 'FCOM-KOC', 'short_name' => 'FCOM Kochi', 'campus_code' => 'KOCHI', 'appeared_students' => 2060, 'passed_students' => 1825, 'failed_students' => 235, 'arrear_students' => 188, 'pass_percentage' => 88.59, 'prev_semester_pass_pct' => 86.80],
             ['college_id' => 9, 'college_code' => 'FET-KOC', 'short_name' => 'FET Kochi', 'campus_code' => 'KOCHI', 'appeared_students' => 3380, 'passed_students' => 2960, 'failed_students' => 420, 'arrear_students' => 345, 'pass_percentage' => 87.57, 'prev_semester_pass_pct' => 85.90],
@@ -1357,7 +1357,7 @@ class DashboardAnalyticsService
         foreach ($rows as $r) {
             $mIdx = ((int) $r['month_index']) - 1;
             $amt = (float) $r['total_amount'];
-            if ($r['campus_code'] === 'BLR') {
+            if ($r['campus_code'] === 'CHENNAI') {
                 $blr[$mIdx] = $amt;
             } else {
                 $kochi[$mIdx] = $amt;
