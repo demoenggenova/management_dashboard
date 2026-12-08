@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PK DAS (DEEMED TO BE UNIVERSITY) - NOVAPORTAL ERP Super Admin Institutional Performance & Analytics Dashboard">
-  <meta name="author" content="PK DAS (DEEMED TO BE UNIVERSITY) Institutional Intelligence">
-  <title><?= esc($page_title ?? 'PK DAS (DEEMED TO BE UNIVERSITY) | Institutional Performance & Analytics') ?></title>
+  <meta name="description" content="Jeppiaar University - NOVAPORTAL ERP Super Admin Institutional Performance & Analytics Dashboard">
+  <meta name="author" content="Jeppiaar University Institutional Intelligence">
+  <title><?= esc($page_title ?? 'Jeppiaar University | Institutional Performance & Analytics') ?></title>
   
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="<?= base_url('assets/images/favicon.png') ?>">
@@ -34,14 +34,14 @@
     <!-- MAIN WORKSPACE & CONTENT AREA -->
     <div class="main-content-wrapper">
 
-      <!-- TOP APP NAVIGATION BAR (PK DAS DEEMED TO BE UNIVERSITY) -->
+      <!-- TOP APP NAVIGATION BAR (JEPPIAAR UNIVERSITY) -->
       <header class="jain-topbar d-flex align-items-center justify-content-between px-3">
         
-        <!-- Left: PK DAS University Logo & Title -->
+        <!-- Left: Jeppiaar University Logo & Title -->
         <div class="brand-wrapper d-flex align-items-center gap-3">
-          <img src="<?= base_url('assets/images/pk-das-logo.jpg') ?>" alt="PK DAS (DEEMED TO BE UNIVERSITY)" class="pkdas-topbar-logo" style="height: 42px; width: auto; max-width: 175px; object-fit: contain; border-radius: 4px; background: #ffffff; padding: 2px 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
+          <img src="<?= base_url('assets/images/jeppiaar-logo.png') ?>" alt="Jeppiaar University" class="jeppiaar-topbar-logo" style="height: 42px; width: auto; max-width: 175px; object-fit: contain; border-radius: 4px; background: #ffffff; padding: 2px 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
           <div>
-            <h1 class="jain-title-text" style="font-size: 0.95rem; font-weight: 800; color: #1e1b4b; line-height: 1.2; margin: 0;">PK DAS (DEEMED TO BE UNIVERSITY)</h1>
+            <h1 class="jain-title-text" style="font-size: 0.95rem; font-weight: 800; color: #1e1b4b; line-height: 1.2; margin: 0;">JEPPIAAR UNIVERSITY</h1>
             <p class="jain-subtitle-text mb-0" style="font-size: 0.70rem; font-weight: 600; color: #475569; letter-spacing: 0.2px;">INSTITUTIONAL PERFORMANCE &amp; ANALYTICS &bull; ALL 10 CONSTITUENT FACULTIES</p>
           </div>
         </div>

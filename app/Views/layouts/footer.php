@@ -3,7 +3,7 @@
         <div class="container-fluid px-4">
           <div class="d-flex flex-column flex-md-row align-items-center justify-content-between text-muted small">
             <div>
-              &copy; <?= date('Y') ?> <strong>PK DAS (DEEMED TO BE UNIVERSITY)</strong> &bull; NOVAPORTAL ERP Enterprise Analytics Suite. All Rights Reserved.
+              &copy; <?= date('Y') ?> <strong>Jeppiaar University</strong> &bull; NOVAPORTAL ERP Enterprise Analytics Suite. All Rights Reserved.
             </div>
             <div class="d-flex align-items-center gap-3 mt-2 mt-md-0">
               <span>Bangalore Campus (3 Faculties) &bull; Kochi Campus (7 Faculties)</span>
@@ -103,7 +103,7 @@
               </div>
               <div class="bg-white p-3 rounded border shadow-xs" style="font-size: 0.88rem; min-height: 130px;">
                 <div class="text-center pb-2 border-bottom mb-2">
-                  <div class="fw-bold text-uppercase text-navy letter-spacing-1" style="font-size: 0.82rem;">PK DAS (DEEMED TO BE UNIVERSITY) &bull; Official Dossier Clearance</div>
+                  <div class="fw-bold text-uppercase text-navy letter-spacing-1" style="font-size: 0.82rem;">JEPPIAAR UNIVERSITY &bull; Official Dossier Clearance</div>
                   <div class="text-muted small">Statutory Academic Moderation &amp; Authentication Clearance Docket</div>
                 </div>
                 <div class="row g-2 py-1">
@@ -161,7 +161,7 @@
         <!-- Modal Header -->
         <div class="drilldown-modal-header d-flex align-items-center justify-content-between">
           <div class="d-flex align-items-center gap-3">
-            <img src="<?= base_url('assets/images/pk-das-emblem.png') ?>" alt="PK DAS Emblem" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,0.25);">
+            <img src="<?= base_url('assets/images/jeppiaar-emblem.png') ?>" alt="Jeppiaar University Emblem" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,0.25);">
             <div>
               <div class="d-flex align-items-center gap-2 flex-wrap">
                 <span class="badge bg-warning text-dark fw-bold" id="modalCollegeCode">FET-BLR</span>
@@ -172,7 +172,7 @@
               <h5 class="modal-title fw-bold text-white mb-0 mt-1" id="modalCollegeName">Faculty of Engineering and Technology - BLR</h5>
               <div class="text-white text-opacity-75 small">
                 <i class="bi bi-person-fill"></i> Dean: <span id="modalDeanName" class="fw-semibold text-white">Dr. R. K. Narayanan</span> &bull; 
-                <i class="bi bi-envelope"></i> <span id="modalDeanEmail" class="text-white-50">dean.fet.blr@pkdasuniversity.ac.in</span>
+                <i class="bi bi-envelope"></i> <span id="modalDeanEmail" class="text-white-50">dean.fet.blr@jeppiaaruniversity.ac.in</span>
               </div>
             </div>
           </div>
@@ -1033,7 +1033,7 @@
 
   <!-- FLOATING DRILL-DOWN TOAST NOTIFICATION -->
   <div id="drilldownToast" class="drilldown-toast p-3 d-none align-items-center gap-3">
-    <img src="<?= base_url('assets/images/pk-das-emblem.png') ?>" alt="PK DAS" style="width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: #ffffff; border: 1px solid #ffffff;">
+    <img src="<?= base_url('assets/images/jeppiaar-emblem.png') ?>" alt="Jeppiaar University" style="width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: #ffffff; border: 1px solid #ffffff;">
     <div>
       <div class="fw-bold text-white small" id="toastTitle">Faculty Drill-Down Activated</div>
       <div class="text-white-50 text-truncate" style="max-width:280px; font-size:0.75rem;" id="toastDesc">Loading granular performance records...</div>
@@ -1065,7 +1065,7 @@
             <span class="badge bg-primary text-white px-2 py-1 font-monospace" id="docViewerBadge">#DOC-2026-9821</span>
             <div>
               <h5 class="m-0 fw-bold text-white fs-6" id="docViewerTitle">Official ERP Statutory Dossier Viewer</h5>
-              <div class="small text-white text-opacity-75" id="docViewerSubtitle">PK DAS (DEEMED TO BE UNIVERSITY) Enterprise Clearance Record</div>
+              <div class="small text-white text-opacity-75" id="docViewerSubtitle">Jeppiaar University Enterprise Clearance Record</div>
             </div>
           </div>
           <div class="d-flex align-items-center gap-2">
@@ -1079,10 +1079,10 @@
           <div class="bg-white p-4 p-md-5 rounded shadow-sm border mx-auto" style="max-width: 850px; min-height: 700px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
             <!-- Document Header -->
             <div class="text-center pb-3 border-bottom mb-4">
-              <img src="<?= base_url('assets/images/pk-das-logo.jpg') ?>" alt="PK DAS (DEEMED TO BE UNIVERSITY)" style="height: 52px; width: auto; object-fit: contain; margin-bottom: 8px;">
-              <div class="fw-bold text-navy" style="font-size: 1.3rem; letter-spacing: 0.5px;">PK DAS (DEEMED TO BE UNIVERSITY)</div>
+              <img src="<?= base_url('assets/images/jeppiaar-logo.png') ?>" alt="Jeppiaar University" style="height: 52px; width: auto; object-fit: contain; margin-bottom: 8px;">
+              <div class="fw-bold text-navy" style="font-size: 1.3rem; letter-spacing: 0.5px;">JEPPIAAR UNIVERSITY</div>
               <div class="text-muted small text-uppercase">Office of the Controller of Examinations &amp; Statutory Academic Council</div>
-              <div class="text-muted small">Center of Academic Excellence &bull; Deemed to be University under Section 3 of UGC Act 1956</div>
+              <div class="text-muted small">Center of Academic Excellence &bull; Jeppiaar University Institutional ERP Governance</div>
               <div class="badge bg-primary bg-opacity-10 text-primary mt-2 px-3 py-1 font-monospace" style="font-size:0.8rem;">CONFIDENTIAL STATUTORY AUDIT DOSSIER</div>
             </div>
 
@@ -1146,7 +1146,7 @@
 
             <!-- Security Footer -->
             <div class="mt-4 pt-3 border-top text-center text-muted" style="font-size:0.7rem;">
-              <div>This official document is generated from PK DAS (DEEMED TO BE UNIVERSITY) Core ERP. Tampering or unauthorized redistribution is strictly prohibited.</div>
+              <div>This official document is generated from Jeppiaar University Core ERP. Tampering or unauthorized redistribution is strictly prohibited.</div>
               <div class="font-monospace text-secondary mt-1" id="docViewHashBottom">SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</div>
             </div>
           </div>

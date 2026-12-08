@@ -1449,7 +1449,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const isPct = data.kpiKey.includes('percentage') || data.kpiKey.includes('rate') || data.kpiKey === 'pass_percentage' || data.kpiKey === 'placement_percentage' || data.kpiKey === 'attendance_percentage';
     const fmt = (v) => isCurrency ? window.NovaPortalData.formatCr(v) : (isPct ? `${Number(v).toFixed(2)}%` : Number(v).toLocaleString('en-IN'));
 
-    let csv = `PK DAS (DEEMED TO BE UNIVERSITY) - NOVAPORTAL ERP\n`;
+    let csv = `JEPPIAAR UNIVERSITY - NOVAPORTAL ERP\n`;
     csv += `EXECUTIVE KPI COMPARATIVE DOSSIER: ${data.title.toUpperCase()}\n`;
     csv += `Active Filter: Campus ${state.campus} | Academic Year ${state.academicYear} | Semester ${state.semester}\n`;
     csv += `Current Period: ${data.currPeriod} | Previous Period: ${data.prevPeriod}\n`;
@@ -3626,7 +3626,7 @@ const WORKFLOW_DATA = {
     priorityClass: 'bg-warning text-dark',
     created: '16-11-2026',
     updatedBy: 'Accounts Officer',
-    queryText: 'Formal sanction request for disbursing ₹14,20,000 across 28 eligible students under the PK DAS Merit-cum-Means Institutional Concession Scheme. Finance committee preliminary audit verified parent income ceilings and minimum 8.0 CGPA criteria.',
+    queryText: 'Formal sanction request for disbursing ₹14,20,000 across 28 eligible students under the Jeppiaar University Merit-cum-Means Institutional Concession Scheme. Finance committee preliminary audit verified parent income ceilings and minimum 8.0 CGPA criteria.',
     docName: 'FMS_Kochi_Scholarship_Disbursement_Sanction_2026.pdf',
     docCollege: 'Faculty of Management Studies (Kochi)',
     docRemarks: 'Finance Advisory: Total sanction within allocated institutional budget ceiling of ₹18.0 Lakhs.'
@@ -3658,7 +3658,7 @@ const WORKFLOW_DATA = {
     priorityClass: 'bg-primary',
     created: '14-11-2026',
     updatedBy: 'Dean Research',
-    queryText: 'Verification docket for faculty research publication incentives covering 12 Q1 Scopus journal papers with first-author affiliation to PK DAS University. Cumulative cash incentive of ₹3,60,000 recommended per University Research Incentive Policy 2026.',
+    queryText: 'Verification docket for faculty research publication incentives covering 12 Q1 Scopus journal papers with first-author affiliation to Jeppiaar University. Cumulative cash incentive of ₹3,60,000 recommended per University Research Incentive Policy 2026.',
     docName: 'FET_Kochi_Scopus_Q1_Incentive_Audit_Report.pdf',
     docCollege: 'Faculty of Engineering and Technology (Kochi)',
     docRemarks: 'Dean Research Endorsement: Turnitin similarity indices verified < 10% with zero self-citation anomalies.'
@@ -3736,7 +3736,7 @@ window.handleWorkflowAction = function (action) {
     <i class="bi bi-shield-check-fill text-success fs-3"></i>
     <div>
       <div class="fw-bold">${currentActiveWfId} &bull; Decision: ${action}</div>
-      <div class="small text-muted">Digital signature & timestamp registered into PK DAS Core ERP Audit Trail.</div>
+      <div class="small text-muted">Digital signature & timestamp registered into Jeppiaar University Core ERP Audit Trail.</div>
     </div>
   `;
   document.body.appendChild(toast);
@@ -3771,7 +3771,7 @@ window.openWorkflowDocumentViewer = function () {
 
 window.downloadWorkflowDocument = function () {
   const item = WORKFLOW_DATA[currentActiveWfId] || WORKFLOW_DATA['WF-9821'];
-  const fileName = item.docName || 'PKDAS_ERP_Official_Docket.pdf';
+  const fileName = item.docName || 'Jeppiaar_ERP_Official_Docket.pdf';
 
   const toast = document.createElement('div');
   toast.className = 'alert alert-primary position-fixed shadow-lg d-flex align-items-center gap-2';

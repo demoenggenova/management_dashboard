@@ -9,16 +9,16 @@ window.NovaPortalData = (function () {
 
   // Master Roster of All 10 Institutional Faculties
   const COLLEGES = [
-    { id: 1, code: 'FET-BLR', name: 'Faculty of Engineering and Technology - BLR', shortName: 'FET Bangalore', campus: 'BLR', category: 'Engineering', est: 2005, dean: 'Dr. R. K. Narayanan', email: 'dean.fet.blr@pkdasuniversity.ac.in' },
-    { id: 2, code: 'FCOM-BLR', name: 'Faculty of Commerce - BLR', shortName: 'FCOM Bangalore', campus: 'BLR', category: 'Commerce', est: 2008, dean: 'Dr. Meera Vasudevan', email: 'dean.fcom.blr@pkdasuniversity.ac.in' },
-    { id: 3, code: 'FMS-BLR', name: 'Faculty of Management Studies - BLR', shortName: 'FMS Bangalore', campus: 'BLR', category: 'Management', est: 2006, dean: 'Dr. Arvind Swaminathan', email: 'dean.fms.blr@pkdasuniversity.ac.in' },
-    { id: 4, code: 'FAC-KOC', name: 'Faculty of Applied Computing - Kochi', shortName: 'FAC Kochi', campus: 'KOCHI', category: 'Applied Computing', est: 2014, dean: 'Dr. George Mathew', email: 'dean.fac.koc@pkdasuniversity.ac.in' },
-    { id: 5, code: 'FAHSS-KOC', name: 'Faculty of Arts, Humanities and Social Sciences - Kochi', shortName: 'FAHSS Kochi', campus: 'KOCHI', category: 'Humanities', est: 2012, dean: 'Dr. Ananya Roy', email: 'dean.fahss.koc@pkdasuniversity.ac.in' },
-    { id: 6, code: 'FCD-KOC', name: 'Faculty of Creativity and Design - Kochi', shortName: 'FCD Kochi', campus: 'KOCHI', category: 'Design', est: 2016, dean: 'Prof. Rajesh Varier', email: 'dean.fcd.koc@pkdasuniversity.ac.in' },
-    { id: 7, code: 'FMS-KOC', name: 'Faculty of Management Studies - Kochi', shortName: 'FMS Kochi', campus: 'KOCHI', category: 'Management', est: 2013, dean: 'Dr. K. S. Pillai', email: 'dean.fms.koc@pkdasuniversity.ac.in' },
-    { id: 8, code: 'FCOM-KOC', name: 'Faculty of Commerce - Kochi', shortName: 'FCOM Kochi', campus: 'KOCHI', category: 'Commerce', est: 2013, dean: 'Dr. Jacob Abraham', email: 'dean.fcom.koc@pkdasuniversity.ac.in' },
-    { id: 9, code: 'FET-KOC', name: 'Faculty of Engineering and Technology - Kochi', shortName: 'FET Kochi', campus: 'KOCHI', category: 'Engineering', est: 2011, dean: 'Dr. Suresh Kumar N.', email: 'dean.fet.koc@pkdasuniversity.ac.in' },
-    { id: 10, code: 'FBAS-KOC', name: 'Faculty of Basic and Applied Sciences - Kochi', shortName: 'FBAS Kochi', campus: 'KOCHI', category: 'Basic Sciences', est: 2015, dean: 'Dr. Sujatha Nair', email: 'dean.fbas.koc@pkdasuniversity.ac.in' }
+    { id: 1, code: 'FET-BLR', name: 'Faculty of Engineering and Technology - BLR', shortName: 'FET Bangalore', campus: 'BLR', category: 'Engineering', est: 2005, dean: 'Dr. R. K. Narayanan', email: 'dean.fet.blr@jeppiaaruniversity.ac.in' },
+    { id: 2, code: 'FCOM-BLR', name: 'Faculty of Commerce - BLR', shortName: 'FCOM Bangalore', campus: 'BLR', category: 'Commerce', est: 2008, dean: 'Dr. Meera Vasudevan', email: 'dean.fcom.blr@jeppiaaruniversity.ac.in' },
+    { id: 3, code: 'FMS-BLR', name: 'Faculty of Management Studies - BLR', shortName: 'FMS Bangalore', campus: 'BLR', category: 'Management', est: 2006, dean: 'Dr. Arvind Swaminathan', email: 'dean.fms.blr@jeppiaaruniversity.ac.in' },
+    { id: 4, code: 'FAC-KOC', name: 'Faculty of Applied Computing - Kochi', shortName: 'FAC Kochi', campus: 'KOCHI', category: 'Applied Computing', est: 2014, dean: 'Dr. George Mathew', email: 'dean.fac.koc@jeppiaaruniversity.ac.in' },
+    { id: 5, code: 'FAHSS-KOC', name: 'Faculty of Arts, Humanities and Social Sciences - Kochi', shortName: 'FAHSS Kochi', campus: 'KOCHI', category: 'Humanities', est: 2012, dean: 'Dr. Ananya Roy', email: 'dean.fahss.koc@jeppiaaruniversity.ac.in' },
+    { id: 6, code: 'FCD-KOC', name: 'Faculty of Creativity and Design - Kochi', shortName: 'FCD Kochi', campus: 'KOCHI', category: 'Design', est: 2016, dean: 'Prof. Rajesh Varier', email: 'dean.fcd.koc@jeppiaaruniversity.ac.in' },
+    { id: 7, code: 'FMS-KOC', name: 'Faculty of Management Studies - Kochi', shortName: 'FMS Kochi', campus: 'KOCHI', category: 'Management', est: 2013, dean: 'Dr. K. S. Pillai', email: 'dean.fms.koc@jeppiaaruniversity.ac.in' },
+    { id: 8, code: 'FCOM-KOC', name: 'Faculty of Commerce - Kochi', shortName: 'FCOM Kochi', campus: 'KOCHI', category: 'Commerce', est: 2013, dean: 'Dr. Jacob Abraham', email: 'dean.fcom.koc@jeppiaaruniversity.ac.in' },
+    { id: 9, code: 'FET-KOC', name: 'Faculty of Engineering and Technology - Kochi', shortName: 'FET Kochi', campus: 'KOCHI', category: 'Engineering', est: 2011, dean: 'Dr. Suresh Kumar N.', email: 'dean.fet.koc@jeppiaaruniversity.ac.in' },
+    { id: 10, code: 'FBAS-KOC', name: 'Faculty of Basic and Applied Sciences - Kochi', shortName: 'FBAS Kochi', campus: 'KOCHI', category: 'Basic Sciences', est: 2015, dean: 'Dr. Sujatha Nair', email: 'dean.fbas.koc@jeppiaaruniversity.ac.in' }
   ];
 
     // Comprehensive Department Breakdown for ALL 10 Faculties

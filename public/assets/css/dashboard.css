@@ -106,8 +106,8 @@ body {
   gap: 12px;
 }
 
-/* PK DAS University Logo & Emblems */
-.pkdas-topbar-logo {
+/* Jeppiaar University Logo & Emblems */
+.jeppiaar-topbar-logo {
   height: 42px;
   width: auto;
   max-width: 175px;
@@ -119,7 +119,7 @@ body {
   flex-shrink: 0;
 }
 
-.pkdas-emblem-badge {
+.jeppiaar-emblem-badge {
   width: 40px;
   height: 40px;
   border-radius: 50%;
